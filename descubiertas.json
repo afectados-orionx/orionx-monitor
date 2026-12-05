@@ -1,22 +1,7 @@
 {
  "_nota": "Direcciones propuestas por el monitor a partir de movimientos reales: destinos de salidas y, en BTC/LTC, entradas gastadas junto a una vigilada (misma billetera) o posibles vueltos. NO están validadas: una persona debe confirmar la liga y, si corresponde, pasarlas a direcciones.json. 'seguir': true hace que el monitor consulte su saldo en cada corrida y avise de sus movimientos; se activa sola cuando el destino recibe US$ 10,000 o más de una dirección del caso, no tiene etiqueta pública de exchange y está a 2 saltos o menos ('salto': 1 = destino directo de una dirección de la lista). Vigilar no es afirmar: para publicarla como dirección del caso hay que validar la liga a mano.",
- "actualizado": "2026-12-05 07:28 UTC",
+ "actualizado": "2026-12-05 17:03 UTC",
  "direcciones": [
-  {
-   "red": "ETH",
-   "direccion": "0xb51b607dc67eee986bf978f7873a57b8e8c8d89b",
-   "origen": "0x58b704065b7aff3ed351052f8560019e05925023",
-   "motivo": "destino de una salida",
-   "hash": "0xa40c05a93b93c292bb1431e6d0a0f14e45ceee9d0666eedbb5bc7d99d6a10656",
-   "desde": "2026-11-20 03:05 UTC",
-   "ultima": "2026-11-20 03:05 UTC",
-   "veces": 1,
-   "salto": 3,
-   "valor_usd_max": 5.07,
-   "misma_billetera": false,
-   "seguir": false,
-   "explorer": "https://etherscan.io/address/0xb51b607dc67eee986bf978f7873a57b8e8c8d89b"
-  },
   {
    "red": "ETH",
    "direccion": "0x95b0d05257baa01b1983678a880ffdcba2a99dd9",
@@ -2299,6 +2284,21 @@
    "misma_billetera": false,
    "seguir": false,
    "explorer": "https://etherscan.io/address/0x285344b86b9fb9538c86ec46b76dba8356246a12"
+  },
+  {
+   "red": "ETH",
+   "direccion": "0x56cb7e233f5814cc302f08b37bf38419318caafa",
+   "origen": "0xfe2415ea1c2fb0aee85e355ef82618ba99125847",
+   "motivo": "destino de una salida",
+   "hash": "0x94f4e94e533234a64f6dcba56995eaa0591d2c2962c7705dd6c5cd848d41fad7",
+   "desde": "2026-12-05 17:06 UTC",
+   "ultima": "2026-12-05 17:06 UTC",
+   "veces": 2,
+   "salto": 3,
+   "valor_usd_max": 1509.96,
+   "misma_billetera": false,
+   "seguir": false,
+   "explorer": "https://etherscan.io/address/0x56cb7e233f5814cc302f08b37bf38419318caafa"
   },
   {
    "red": "ETH",
