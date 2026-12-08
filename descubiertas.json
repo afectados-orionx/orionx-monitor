@@ -1,6 +1,6 @@
 {
  "_nota": "Direcciones propuestas por el monitor a partir de movimientos reales: destinos de salidas y, en BTC/LTC, entradas gastadas junto a una vigilada (misma billetera) o posibles vueltos. NO están validadas: una persona debe confirmar la liga y, si corresponde, pasarlas a direcciones.json. 'seguir': true hace que el monitor consulte su saldo en cada corrida y avise de sus movimientos; se activa sola cuando el destino recibe US$ 10,000 o más de una dirección del caso, no tiene etiqueta pública de exchange y está a 2 saltos o menos ('salto': 1 = destino directo de una dirección de la lista). Vigilar no es afirmar: para publicarla como dirección del caso hay que validar la liga a mano.",
- "actualizado": "2026-12-07 21:43 UTC",
+ "actualizado": "2026-12-08 07:33 UTC",
  "direcciones": [
   {
    "red": "ETH",
@@ -446,14 +446,14 @@
    "motivo": "destino de una salida",
    "hash": "0xbbfa2c9c547f92830b041d5978f3ee658fa8676fa1785d9f9c33659b0d77521c",
    "desde": "2026-11-23 17:56 UTC",
-   "ultima": "2026-12-04 23:50 UTC",
-   "veces": 7,
+   "ultima": "2026-12-08 07:36 UTC",
+   "veces": 8,
    "salto": 2,
    "valor_usd_max": 166390.88,
    "misma_billetera": false,
    "seguir": false,
    "explorer": "https://etherscan.io/address/0xe8fec5e0c495dfec6eaca97a531e6e6c09f48c5c",
-   "seguir_motivo": "NO se vigila sola: el origen 0xd5133f2f…7c863e repartió a 4 destinos grandes en una sola corrida (se comporta como agregador de terceros). Revisar a mano. Reparto: 0xe8fec5e0…f48c5c US$ 42,380, 0x58a7f7d1…6afd63 US$ 26,182, 0xab248adb…812d81 US$ 24,321, 0x48b5c2e5…be93cf US$ 12,565"
+   "seguir_motivo": "NO se vigila sola: el origen 0xd5133f2f…7c863e repartió a 4 destinos grandes en una sola corrida (se comporta como agregador de terceros). Revisar a mano. Reparto: 0xab248adb…812d81 US$ 185,380, 0xbf432e5c…b7878b US$ 53,342, 0x36c4f705…566fe3 US$ 53,254, 0xe8fec5e0…f48c5c US$ 47,110"
   },
   {
    "red": "ETH",
@@ -462,14 +462,14 @@
    "motivo": "destino de una salida",
    "hash": "0x46d3e2544f57dfd85e4e10fcb9c0da86159a4c368d5cd78cb95260a86e2b2a9f",
    "desde": "2026-11-23 17:56 UTC",
-   "ultima": "2026-12-04 07:52 UTC",
-   "veces": 5,
+   "ultima": "2026-12-08 07:36 UTC",
+   "veces": 6,
    "salto": 2,
-   "valor_usd_max": 14535.73,
+   "valor_usd_max": 53341.5,
    "misma_billetera": false,
    "seguir": false,
    "explorer": "https://etherscan.io/address/0xbf432e5c230b70785163a8d806ec2f76c7b7878b",
-   "seguir_motivo": "NO se vigila sola: el origen 0xd5133f2f…7c863e repartió a 7 destinos grandes en una sola corrida (se comporta como agregador de terceros). Revisar a mano. Reparto: 0x39ff9deb…48b489 US$ 84,772, 0xed564c06…875d40 US$ 69,426, 0xab248adb…812d81 US$ 27,935, 0x8641b0eb…86e9ae US$ 19,627, 0xe8fec5e0…f48c5c US$ 17,162, 0xbf432e5c…b7878b US$ 14,536"
+   "seguir_motivo": "NO se vigila sola: el origen 0xd5133f2f…7c863e repartió a 4 destinos grandes en una sola corrida (se comporta como agregador de terceros). Revisar a mano. Reparto: 0xab248adb…812d81 US$ 185,380, 0xbf432e5c…b7878b US$ 53,342, 0x36c4f705…566fe3 US$ 53,254, 0xe8fec5e0…f48c5c US$ 47,110"
   },
   {
    "red": "ETH",
@@ -493,8 +493,8 @@
    "motivo": "destino de una salida",
    "hash": "0xd80dd79c0bd96df8d0b3bf20185930bb9444a6497d2a3951a7993847623bc687",
    "desde": "2026-11-24 05:56 UTC",
-   "ultima": "2026-11-24 05:56 UTC",
-   "veces": 1,
+   "ultima": "2026-12-08 07:35 UTC",
+   "veces": 2,
    "salto": 2,
    "valor_usd_max": 8755.12,
    "misma_billetera": false,
@@ -508,14 +508,14 @@
    "motivo": "destino de una salida",
    "hash": "0xd843ed226166dd81f306f0bb3858741ada871f965ff1ad3e71930b7d2900eb4f",
    "desde": "2026-11-24 05:56 UTC",
-   "ultima": "2026-12-01 10:45 UTC",
-   "veces": 2,
+   "ultima": "2026-12-08 07:35 UTC",
+   "veces": 3,
    "salto": 2,
-   "valor_usd_max": 48930.38,
+   "valor_usd_max": 53254.13,
    "misma_billetera": false,
    "seguir": false,
    "explorer": "https://etherscan.io/address/0x36c4f705b6ed3cc41586b602e278e40fc5566fe3",
-   "seguir_motivo": "NO se vigila sola: el origen 0xd5133f2f…7c863e repartió a 5 destinos grandes en una sola corrida (se comporta como agregador de terceros). Revisar a mano. Reparto: 0xe8fec5e0…f48c5c US$ 166,391, 0x39ff9deb…48b489 US$ 117,608, 0xab248adb…812d81 US$ 49,557, 0xed564c06…875d40 US$ 39,800, 0x36c4f705…566fe3 US$ 33,279"
+   "seguir_motivo": "NO se vigila sola: el origen 0xd5133f2f…7c863e repartió a 4 destinos grandes en una sola corrida (se comporta como agregador de terceros). Revisar a mano. Reparto: 0xab248adb…812d81 US$ 185,380, 0xbf432e5c…b7878b US$ 53,342, 0x36c4f705…566fe3 US$ 53,254, 0xe8fec5e0…f48c5c US$ 47,110"
   },
   {
    "red": "ETH",
@@ -663,14 +663,14 @@
    "motivo": "destino de una salida",
    "hash": "0x8312c1f687f1e9c40acae20f10ddd6fee4dbd85fc8cf87fef784563680544201",
    "desde": "2026-11-25 02:19 UTC",
-   "ultima": "2026-12-04 23:50 UTC",
-   "veces": 7,
+   "ultima": "2026-12-08 07:36 UTC",
+   "veces": 8,
    "salto": 2,
-   "valor_usd_max": 49557.14,
+   "valor_usd_max": 185380.43,
    "misma_billetera": false,
    "seguir": false,
    "explorer": "https://etherscan.io/address/0xab248adb2e202cc27727c364658349858d812d81",
-   "seguir_motivo": "NO se vigila sola: el origen 0xd5133f2f…7c863e repartió a 4 destinos grandes en una sola corrida (se comporta como agregador de terceros). Revisar a mano. Reparto: 0xe8fec5e0…f48c5c US$ 42,380, 0x58a7f7d1…6afd63 US$ 26,182, 0xab248adb…812d81 US$ 24,321, 0x48b5c2e5…be93cf US$ 12,565"
+   "seguir_motivo": "NO se vigila sola: el origen 0xd5133f2f…7c863e repartió a 4 destinos grandes en una sola corrida (se comporta como agregador de terceros). Revisar a mano. Reparto: 0xab248adb…812d81 US$ 185,380, 0xbf432e5c…b7878b US$ 53,342, 0x36c4f705…566fe3 US$ 53,254, 0xe8fec5e0…f48c5c US$ 47,110"
   },
   {
    "red": "ETH",
@@ -2928,8 +2928,8 @@
    "motivo": "destino de una salida",
    "hash": "0x3e9472af12f87af1effca6a22f8b547144388ad3a47ad3b3d76b76441e958424",
    "desde": "2026-11-05 20:37 UTC",
-   "ultima": "2026-11-25 02:18 UTC",
-   "veces": 4,
+   "ultima": "2026-12-08 07:35 UTC",
+   "veces": 5,
    "salto": 1,
    "valor_usd_max": 302233.3,
    "misma_billetera": false,
