@@ -111,9 +111,10 @@ footer{color:var(--mut);font-size:12.5px;margin-top:28px;line-height:1.6;border-
     <h3 style="margin-top:0">En palabras simples</h3>
     <p>OrionX guardaba las criptomonedas de sus clientes en billeteras propias. Esas billeteras son públicas: cualquiera puede ver cuánto hay y hacia dónde se mueve, aunque no quién las controla. Esta página revisa cada hora las que se han logrado identificar y avisa si algo se mueve.</p>
     <ul>
-      <li><b>Billeteras de OrionX</b>: donde la empresa recibía depósitos, pagaba retiros o guardaba reservas.</li>
+      <li><b>Billeteras de OrionX</b>: donde la empresa recibía depósitos, pagaba retiros o guardaba reservas, con respaldo directo (por ejemplo, retiros de clientes que salieron de ahí).</li>
+      <li><b>Probable OrionX (en verificación)</b>: operan junto con billeteras de OrionX según la cadena, pero falta una prueba directa. Se vigilan igual y no se suman como de OrionX.</li>
       <li><b>En verificación</b>: direcciones con saldos grandes que se conectan a OrionX solo de forma indirecta. Se vigilan, pero la atribución todavía no está confirmada.</li>
-      <li><b>Destinos de desvío</b>: direcciones a las que salieron fondos desde OrionX y que no se han movido más. Son las que más importa vigilar y sobre las que se pueden pedir medidas cautelares.</li>
+      <li><b>Destinos de desvío</b>: direcciones a las que salieron fondos desde OrionX. No se sabe quién las controla: eso lo debe establecer la Fiscalía. Importa vigilarlas por si se mueven.</li>
       <li><b>Citadas en la querella</b>: direcciones que la propia OrionX menciona en su acción judicial.</li>
     </ul>
     <p class="nota">Solo la Fiscalía puede establecer quién controla una dirección. Aquí se muestra lo que la cadena de bloques permite ver.</p>
@@ -209,7 +210,8 @@ function filtros(el,grupos,onchange){let sel={};el.innerHTML=grupos.map(g=>`<spa
 // datos del monitor
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{
   document.getElementById('act').textContent='Última actualización: '+d.actualizado+(d.errores?.length?` · ${d.errores.length} consulta(s) con error (se muestra el último dato conocido)`:'')+(d.precios_antiguos?' · precios sin actualizar (CoinGecko no respondió; se usan los anteriores)':'');
-  const or=d.billeteras.filter(b=>b.tipo==='orionx'),dv=d.billeteras.filter(b=>b.tipo==='desvio'),qr=d.billeteras.filter(b=>b.tipo==='querella');
+  const env=b=>b.verificacion==='en_verificacion';   // tipo orionx solo por inferencia en cadena: no se suma como de OrionX
+  const or=d.billeteras.filter(b=>b.tipo==='orionx'&&!env(b)),dv=d.billeteras.filter(b=>b.tipo==='desvio'),qr=d.billeteras.filter(b=>b.tipo==='querella');
   const sum=a=>a.reduce((s,b)=>s+(b.valor_clp||0),0);
   const ev=d.eventos.filter(e=>e.valor_usd!=null||['aprobacion','permisos','congelamiento'].includes(e.tipo_evento));   // monitor.py ya decidió el umbral; aquí solo se muestra
   const hoy=Date.now(),ev7=ev.filter(e=>hoy-new Date(e.fecha.replace(' UTC','Z').replace(' ','T'))<7*864e5).length;
@@ -220,18 +222,19 @@ fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{
     ['Movimientos últimos 7 días',ev7,ev.length?'último: '+ev[0].fecha:'ninguno relevante registrado']
   ].map(c=>`<div class="card"><div class="k">${esc(c[0])}</div><div class="v">${esc(c[1])}</div><div class="d">${esc(c[2])}</div></div>`).join('');
   const TIPO={orionx:'OrionX',desvio:'Desvío',querella:'Querella',puente:'Puente',atribuida:'En verificación',descubierta:'Descubierta'};
+  const nomTipo=b=>env(b)?'Probable OrionX (en verificación)':(TIPO[b.tipo]||b.tipo),claseTipo=b=>env(b)?'atribuida':b.tipo;
   const tb=document.querySelector('#tabla tbody');
-  const pinta=(sel={})=>{tb.innerHTML=d.billeteras.filter(b=>(!sel.Red||b.red===sel.Red)&&(!sel.Tipo||TIPO[b.tipo]===sel.Tipo)).map(b=>{
+  const pinta=(sel={})=>{tb.innerHTML=d.billeteras.filter(b=>(!sel.Red||b.red===sel.Red)&&(!sel.Tipo||nomTipo(b)===sel.Tipo)).map(b=>{
     const toks=Object.entries(b.tokens||{}).filter(([k,v])=>k==='pendiente'||v>0).map(([k,v])=>`<div class="nota">${fmt(v,2)} ${esc(k)}</div>`).join('');
     const frz=Object.entries(b.congelada||{}).filter(([k,v])=>v).map(([k])=>k);
     const sp=(b.tokens_sin_precio||[]).length;
-    return `<tr class="${b.vigilar?'prio':''}"><td><span class="chip ${esc(b.tipo)}">${esc(TIPO[b.tipo]||b.tipo)}</span><div class="nota">${esc(b.red)}</div></td>
+    return `<tr class="${b.vigilar?'prio':''}"><td><span class="chip ${esc(claseTipo(b))}">${esc(nomTipo(b))}</span><div class="nota">${esc(b.red)}</div></td>
       <td>${addr(b.red,b.direccion,b.explorer)}${b.vigilar?'<div class="eye">● vigilancia prioritaria</div>':''}</td>
       <td><b>${esc(b.etiqueta)}</b><div class="nota">${esc(b.nota||'')}</div>${frz.length?`<div class="frz">CONGELADA por el emisor: ${esc(frz.join(', '))}</div>`:''}${sp?`<div class="nota">+${sp} token(s) sin precio de mercado, no contados</div>`:''}${b.error?`<div class="err">Error de consulta: ${esc(b.error)}</div>`:''}</td>
       <td class="num">${fmt(b.saldo)} ${esc(b.moneda)}${toks}</td>
       <td class="num">${clp(b.valor_clp)}</td>
       <td class="nota">${esc(b.ultima||'—')}</td></tr>`}).join('')||'<tr><td colspan="6" class="nota">Sin resultados para ese filtro.</td></tr>'};
-  filtros(document.getElementById('f-bill'),[{nombre:'Red',clave:'Red',valores:[...new Set(d.billeteras.map(b=>b.red))]},{nombre:'Tipo',clave:'Tipo',valores:[...new Set(d.billeteras.map(b=>TIPO[b.tipo]||b.tipo))]}],pinta);
+  filtros(document.getElementById('f-bill'),[{nombre:'Red',clave:'Red',valores:[...new Set(d.billeteras.map(b=>b.red))]},{nombre:'Tipo',clave:'Tipo',valores:[...new Set(d.billeteras.map(nomTipo))]}],pinta);
   pinta();
   document.getElementById('eventos').innerHTML=ev.length?ev.map(e=>`<div><time>${esc(e.fecha)}</time><span class="chip">${esc(e.red)}</span>${e.tipo_evento&&e.tipo_evento!=='saldo'&&e.tipo_evento!=='transferencia'?`<span class="chip querella">${esc(CLASE[e.tipo_evento]||e.tipo_evento)}</span>`:''}<b>${esc(e.etiqueta)}</b> · ${esc(e.detalle)}${e.hash_url?` · <a href="${esc(e.hash_url)}" target="_blank" rel="noopener">ver transacción</a>`:''}${e.contraparte&&!e.contraparte_etiqueta?` · ${addr(e.red,e.contraparte)}`:''}</div>`).join(''):'<div class="nota">Ningún movimiento relevante desde que empezó el monitor.</div>';
   // direcciones descubiertas (las escribe monitor.py en descubiertas.json)

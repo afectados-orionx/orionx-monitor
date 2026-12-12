@@ -227,6 +227,7 @@ def cargar_wallets():
         if not w.get("monitorear"): continue
         m = {k: w.get(k) for k in ("red", "direccion", "etiqueta", "tipo", "vigilar", "nota")}
         if w.get("origen") is not None: m["origen"] = w["origen"]
+        if w.get("verificacion"): m["verificacion"] = w["verificacion"]   # "en_verificacion": tipo orionx solo por inferencia en cadena
         out.append(m)
     return out
 
@@ -1036,8 +1037,10 @@ def usd(v):
     return f"US$ {v:,.0f}".replace(",", ".")
 
 
+def en_verificacion(x):
+    return x.get("verificacion") == "en_verificacion"
 def aviso_urgente(e):
-    que = NOMBRE_SENCILLO.get(e.get("tipo"), "dirección vigilada")
+    que = "billetera en verificación (probable OrionX)" if en_verificacion(e) else NOMBRE_SENCILLO.get(e.get("tipo"), "dirección vigilada")
     if e.get("tipo_evento") == "congelamiento":
         titulo = f"🧊 **Congelamiento** en una {que}"
     else:
@@ -1058,12 +1061,12 @@ def resumen_diario(data, historial, desde, vigiladas):
     solo lo que entra desde afuera y sale hacia afuera (lo que circula entre direcciones vigiladas no se suma dos veces)."""
     ev = [e for e in historial if e.get("fecha", "") > desde]
     fil = data["billeteras"]
-    ori = [f for f in fil if f.get("tipo") == "orionx"]
+    ori = [f for f in fil if f.get("tipo") == "orionx" and not en_verificacion(f)]   # las "en verificación" no se cuentan como de OrionX
     usd_ori = sum(f.get("valor_usd") or 0 for f in ori)
     mov_ori = [e for e in ev if e.get("tipo") in TIPOS_URGENTES and e.get("tipo_evento") in ("transferencia", "saldo")]
     lineas = [f"📋 **Resumen del día del monitor** ({hora_chile():%d-%m-%Y}, hasta las {hora_chile():%H:%M} de Chile)", ""]
     if mov_ori:
-        lineas.append(f"🚨 **Billeteras de OrionX o de la querella: {len(mov_ori)} movimiento(s) hoy.** Ya se avisaron por separado; los admins lo están revisando.")
+        lineas.append(f"🚨 **Billeteras de OrionX, en verificación o de la querella: {len(mov_ori)} movimiento(s) hoy.** Ya se avisaron por separado; los admins lo están revisando.")
     else:
         lineas.append(f"✅ **Las {len(ori)} billeteras de OrionX no se movieron hoy.** Siguen con ≈{usd(usd_ori)} a la vista.")
     terc = [e for e in ev if e.get("tipo") not in TIPOS_URGENTES and e.get("tipo_evento") == "transferencia" and e.get("valor_usd")]
@@ -1250,6 +1253,7 @@ def main():
         fila["valor_usd"] = (s or 0) * pr.get("usd", 0) + sum(v * px.get(kk, {}).get("usd", 0) for kk, v in (fila.get("tokens") or {}).items() if kk in px)
         base = {"fecha": ahora, "red": w["red"], "direccion": w["direccion"], "etiqueta": w["etiqueta"], "tipo": w.get("tipo"),
                 "saldo_antes": (p or {}).get("saldo"), "saldo_despues": s}
+        if w.get("verificacion"): base["verificacion"] = w["verificacion"]
         con_hash = fila.pop("eventos", []) or []
         cubiertas = {e["moneda"] for e in con_hash if e.get("tipo_evento") == "transferencia"}
         for e in con_hash: eventos.append({**base, **e, "valor_usd": round(e["valor_usd"], 2) if e.get("valor_usd") is not None else None})

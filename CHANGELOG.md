@@ -1,5 +1,28 @@
 # Changelog
 
+## 2026-12-12: «Probable OrionX (en verificación)» y evidencias completadas
+
+Para no afirmar más de lo que la cadena prueba, las direcciones de tipo `orionx` se separan en dos:
+
+- **Billeteras de OrionX:** tienen respaldo directo, como retiros de clientes que salieron de ahí, una etiqueta
+  pública del explorador o la misma llave que una billetera ya confirmada.
+- **Probable OrionX (en verificación):** 10 direcciones que se apoyan solo en inferencias en cadena (dirección de
+  vuelto, co-gasto o patrón de uso). En `direcciones.json` llevan `"verificacion": "en_verificacion"` y su etiqueta
+  empieza con «En verificación (probable OrionX)». **Se siguen vigilando igual** y sus movimientos siguen avisándose
+  al instante, pero ya no se suman en «En billeteras de OrionX», ni en la web ni en el resumen diario de Discord.
+
+Cambios:
+
+- `direcciones.json`: el campo `verificacion` en las 10 direcciones. Las etiquetas «Atribuida a OrionX: …» de
+  Dash `XkzYP…` y Bitcoin Cash `qpdxnepz…` pasan a «En verificación: …». Se completaron confianza, evidencia y rol
+  de la caliente de Tron (ancla: un retiro de un afectado del 10-may-2025), de la caliente de Litecoin (ancla: un
+  retiro del 17-nov-2022) y de `0x5528d824…` en BSC y Polygon (misma llave que la caliente de Ethereum).
+- `monitor.py`: copia `verificacion` a `data.json` y a los eventos; el aviso urgente dice «billetera en
+  verificación (probable OrionX)»; el resumen diario cuenta solo las billeteras de OrionX con respaldo directo.
+- `index.html`: el chip y el filtro «Probable OrionX (en verificación)»; la tarjeta «En billeteras de OrionX» no
+  las suma. El texto de «Destinos de desvío» ya no habla de medidas cautelares: no se sabe quién controla esas
+  direcciones y eso lo debe establecer la Fiscalía.
+
 ## 2026-11-23: dos errores de vigilancia: servicios que volvían a seguirse y la caliente BSC sin consultar
 
 - **Servicios de alto volumen.** El 25-sep `detectar_servicios()` empezó a marcar como servicio (mesa OTC,
