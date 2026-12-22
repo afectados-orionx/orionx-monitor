@@ -1,6 +1,6 @@
 {
  "_nota": "Direcciones propuestas por el monitor a partir de movimientos reales: destinos de salidas y, en BTC/LTC, entradas gastadas junto a una vigilada (misma billetera) o posibles vueltos. NO están validadas: una persona debe confirmar la liga y, si corresponde, pasarlas a direcciones.json. 'seguir': true hace que el monitor consulte su saldo en cada corrida y avise de sus movimientos; se activa sola cuando el destino recibe US$ 10,000 o más de una dirección del caso, no tiene etiqueta pública de exchange y está a 2 saltos o menos ('salto': 1 = destino directo de una dirección de la lista). Vigilar no es afirmar: para publicarla como dirección del caso hay que validar la liga a mano.",
- "actualizado": "2026-12-21 18:50 UTC",
+ "actualizado": "2026-12-22 01:17 UTC",
  "direcciones": [
   {
    "red": "ETH",
@@ -700,8 +700,8 @@
    "motivo": "destino de una salida",
    "hash": "0x720f90d6c3d26cf1bb0403672dd54d93732ff81def0c5a5919ef1b0bbab43af5",
    "desde": "2026-12-11 03:21 UTC",
-   "ultima": "2026-12-11 03:21 UTC",
-   "veces": 1,
+   "ultima": "2026-12-22 01:24 UTC",
+   "veces": 2,
    "salto": 3,
    "valor_usd_max": 1498.98,
    "misma_billetera": false,
@@ -910,10 +910,10 @@
    "motivo": "destino de una salida",
    "hash": "0x8fe1305e2c09c72a6992e9f2f79f0f24e908eb410eef979d53e40075b243466b",
    "desde": "2026-12-11 20:46 UTC",
-   "ultima": "2026-12-11 20:46 UTC",
-   "veces": 1,
+   "ultima": "2026-12-22 01:25 UTC",
+   "veces": 3,
    "salto": 3,
-   "valor_usd_max": 1998.93,
+   "valor_usd_max": 9823.72,
    "misma_billetera": false,
    "seguir": false,
    "explorer": "https://etherscan.io/address/0xc6bbfdd7bcd2fba9016aefe1a1810f32acb4d154"
@@ -2398,8 +2398,8 @@
    "motivo": "destino de una salida (EOA con delegación EIP-7702 a 0x0000fb77…bab16b)",
    "hash": "0x540f5af9451f9d910e01b722f94bf4e02ec1769ddbac730fcdc39402a86fe8d8",
    "desde": "2026-09-18 20:19 UTC",
-   "ultima": "2026-12-11 03:19 UTC",
-   "veces": 21,
+   "ultima": "2026-12-22 01:22 UTC",
+   "veces": 22,
    "salto": 1,
    "valor_usd_max": 43357.94,
    "misma_billetera": false,
