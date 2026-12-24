@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24 11:28 UTC",
+ "actualizado": "2026-12-24 18:44 UTC",
  "umbrales": {
   "unidades": {
    "BTC": 0.01,
@@ -21,6 +21,74 @@
   "nota": "Salidas desde almacenamiento en frío (desvío o atribuida), aprobaciones, cambios de permisos, congelamientos y fondeos de gas se avisan sin umbral."
  },
  "alertas": [
+  {
+   "fecha": "2026-12-24 18:38 UTC",
+   "clase": "saldo",
+   "red": "ETH",
+   "direccion": "0xfd56ef367c8a76bc70a9f98f47986c3879752e5a",
+   "abreviada": "0xfd56ef36…752e5a",
+   "etiqueta": "Destino sin etiqueta: 5,24 M USDT desde la caliente; origen de los 200.000 USDT del 15-sep",
+   "tipo": "desvio",
+   "rol": "destino directo de la caliente y origen de fondos hacia la otra atribuida",
+   "moneda": "USDT",
+   "delta": -12813.9999,
+   "saldo_antes": 13219.452667,
+   "saldo_despues": 405.452767,
+   "valor_usd": 12807.41,
+   "motivo": "el cambio supera el umbral de aviso de la red (1.000 USDT)",
+   "frio": false,
+   "explorador": "https://etherscan.io/address/0xfd56ef367c8a76bc70a9f98f47986c3879752e5a",
+   "monitor": "https://afectados-orionx.github.io/orionx-monitor/#movimientos",
+   "transacciones": [
+    {
+     "hash": "0x51e920399d31c4217bcebcc44489ece19eee8769ef29ab1d4e1def7eee371e56",
+     "hash_url": "https://etherscan.io/tx/0x51e920399d31c4217bcebcc44489ece19eee8769ef29ab1d4e1def7eee371e56",
+     "contraparte": "0xfd94c9d300b4deb1442fd7d2d610d982093ba5b5",
+     "contraparte_etiqueta": "descubierta 2026-09-18 20:20 UTC: destino de una salida",
+     "cantidad": 12814.0,
+     "moneda": "USDT",
+     "sentido": "salida",
+     "fecha_cadena": "2026-12-24 14:29 UTC",
+     "valor_usd": 12807.41
+    }
+   ],
+   "titulo": "Monitor OrionX · Movimiento de −12.814 USDT en billetera vigilada (ETH 0xfd56ef36…752e5a) · 2026-12-24 18:38 UTC",
+   "cuerpo": "**Destino sin etiqueta: 5,24 M USDT desde la caliente; origen de los 200.000 USDT del 15-sep** (tipo `desvio`, rol declarado: destino directo de la caliente y origen de fondos hacia la otra atribuida).\n\n- Red: **ETH**\n- Dirección: `0xfd56ef367c8a76bc70a9f98f47986c3879752e5a`\n- Cambio: **-12,813.99990000 USDT** (≈US$ 12,807.41)\n- Saldo antes: 13,219.45266700 USDT\n- Saldo después: 405.45276700 USDT\n- Tx: 12,814 USDT → `0xfd94c9d300b4deb1442fd7d2d610d982093ba5b5` (descubierta 2026-09-18 20:20 UTC: destino de una salida) · https://etherscan.io/tx/0x51e920399d31c4217bcebcc44489ece19eee8769ef29ab1d4e1def7eee371e56 · 2026-12-24 14:29 UTC\n- Detectado: 2026-12-24 18:38 UTC (comparando dos chequeos del monitor)\n- Por qué se avisa: el cambio supera el umbral de aviso de la red (1.000 USDT)\n- Explorador: https://etherscan.io/address/0xfd56ef367c8a76bc70a9f98f47986c3879752e5a\n- Monitor: https://afectados-orionx.github.io/orionx-monitor/#movimientos\n\nDato en cadena; la Fiscalía debe establecer responsabilidades.\n\n¿Tenías fondos en OrionX? Grupo de afectados, plantillas para denunciar y este monitor: https://afectados-orionx.github.io/"
+  },
+  {
+   "fecha": "2026-12-24 18:38 UTC",
+   "clase": "saldo",
+   "red": "ETH",
+   "direccion": "0x55903d69ad9b048ccb20098bed207b1e6369821e",
+   "abreviada": "0x55903d69…69821e",
+   "etiqueta": "Destino de 27.308 USDC desde 0xad1618 (15-sep-2026)",
+   "tipo": "desvio",
+   "rol": "destino de salida",
+   "moneda": "USDT",
+   "delta": -28850.461568,
+   "saldo_antes": 28850.461856,
+   "saldo_despues": 0.000288,
+   "valor_usd": 28835.63,
+   "motivo": "el cambio supera el umbral de aviso de la red (1.000 USDT)",
+   "frio": false,
+   "explorador": "https://etherscan.io/address/0x55903d69ad9b048ccb20098bed207b1e6369821e",
+   "monitor": "https://afectados-orionx.github.io/orionx-monitor/#movimientos",
+   "transacciones": [
+    {
+     "hash": "0xf2fb1b7fafd727d21cad5fdbe31be8b817b0afaee9b3ab888f80ac1547464806",
+     "hash_url": "https://etherscan.io/tx/0xf2fb1b7fafd727d21cad5fdbe31be8b817b0afaee9b3ab888f80ac1547464806",
+     "contraparte": "0x8bc2ab7e073a4141df6129c1992951fe46041731",
+     "contraparte_etiqueta": "descubierta 2026-09-16 11:19 UTC: destino de una salida (EOA con delegación EIP-",
+     "cantidad": 28850.461856,
+     "moneda": "USDT",
+     "sentido": "salida",
+     "fecha_cadena": "2026-12-24 12:04 UTC",
+     "valor_usd": 28835.63
+    }
+   ],
+   "titulo": "Monitor OrionX · Movimiento de −28.850,46 USDT en billetera vigilada (ETH 0x55903d69…69821e) · 2026-12-24 18:38 UTC",
+   "cuerpo": "**Destino de 27.308 USDC desde 0xad1618 (15-sep-2026)** (tipo `desvio`, rol declarado: destino de salida).\n\n- Red: **ETH**\n- Dirección: `0x55903d69ad9b048ccb20098bed207b1e6369821e`\n- Cambio: **-28,850.46156800 USDT** (≈US$ 28,835.63)\n- Saldo antes: 28,850.46185600 USDT\n- Saldo después: 0.00028800 USDT\n- Tx: 28,850.461856 USDT → `0x8bc2ab7e073a4141df6129c1992951fe46041731` (descubierta 2026-09-16 11:19 UTC: destino de una salida (EOA con delegación EIP-) · https://etherscan.io/tx/0xf2fb1b7fafd727d21cad5fdbe31be8b817b0afaee9b3ab888f80ac1547464806 · 2026-12-24 12:04 UTC\n- Detectado: 2026-12-24 18:38 UTC (comparando dos chequeos del monitor)\n- Por qué se avisa: el cambio supera el umbral de aviso de la red (1.000 USDT)\n- Explorador: https://etherscan.io/address/0x55903d69ad9b048ccb20098bed207b1e6369821e\n- Monitor: https://afectados-orionx.github.io/orionx-monitor/#movimientos\n\nDato en cadena; la Fiscalía debe establecer responsabilidades.\n\n¿Tenías fondos en OrionX? Grupo de afectados, plantillas para denunciar y este monitor: https://afectados-orionx.github.io/"
+  },
   {
    "fecha": "2026-12-24 11:21 UTC",
    "clase": "saldo",
@@ -2448,118 +2516,6 @@
    ],
    "titulo": "Monitor OrionX · Movimiento de −4.689,31 USDT en billetera vigilada (ETH 0xfd56ef36…752e5a) · 2026-12-11 20:42 UTC",
    "cuerpo": "**Destino sin etiqueta: 5,24 M USDT desde la caliente; origen de los 200.000 USDT del 15-sep** (tipo `desvio`, rol declarado: destino directo de la caliente y origen de fondos hacia la otra atribuida).\n\n- Red: **ETH**\n- Dirección: `0xfd56ef367c8a76bc70a9f98f47986c3879752e5a`\n- Cambio: **-4,689.30990000 USDT** (≈US$ 4,686.80)\n- Saldo antes: 8,123.93785100 USDT\n- Saldo después: 3,434.62795100 USDT\n- Tx: 2,709 USDT → `0x794a71e5e882656b1b0df385f2c8f196175ffb69` (descubierta 2026-12-04 23:49 UTC: destino de una salida) · https://etherscan.io/tx/0x78b5c810bcc982e9ef0c012f543d6403777aff0f3472b17ac8511e1040b06c88 · 2026-12-11 17:38 UTC\n- Tx: 1,980.31 USDT → `0x6d26086d7042258c6d1a842bfcd43e84266c0e64` · https://etherscan.io/tx/0x20bbfbf1fbd97cb90a0f24947886bdf6028e1a090d603395fd029693c9ae4989 · 2026-12-11 13:19 UTC\n- Detectado: 2026-12-11 20:42 UTC (comparando dos chequeos del monitor)\n- Por qué se avisa: el cambio supera el umbral de aviso de la red (1.000 USDT)\n- Explorador: https://etherscan.io/address/0xfd56ef367c8a76bc70a9f98f47986c3879752e5a\n- Monitor: https://afectados-orionx.github.io/orionx-monitor/#movimientos\n\nDato en cadena; la Fiscalía debe establecer responsabilidades.\n\n¿Tenías fondos en OrionX? Grupo de afectados, plantillas para denunciar y este monitor: https://afectados-orionx.github.io/"
-  },
-  {
-   "fecha": "2026-12-11 20:42 UTC",
-   "clase": "saldo",
-   "red": "ETH",
-   "direccion": "0x55903d69ad9b048ccb20098bed207b1e6369821e",
-   "abreviada": "0x55903d69…69821e",
-   "etiqueta": "Destino de 27.308 USDC desde 0xad1618 (15-sep-2026)",
-   "tipo": "desvio",
-   "rol": "destino de salida",
-   "moneda": "USDT",
-   "delta": -28595.9,
-   "saldo_antes": 29379.450154,
-   "saldo_despues": 783.550154,
-   "valor_usd": 28580.57,
-   "motivo": "el cambio supera el umbral de aviso de la red (1.000 USDT)",
-   "frio": false,
-   "explorador": "https://etherscan.io/address/0x55903d69ad9b048ccb20098bed207b1e6369821e",
-   "monitor": "https://afectados-orionx.github.io/orionx-monitor/#movimientos",
-   "transacciones": [
-    {
-     "hash": "0x3af8b46e070a91be2b4095d83eed097d396f9a15b1f869d87fcac375f7acc385",
-     "hash_url": "https://etherscan.io/tx/0x3af8b46e070a91be2b4095d83eed097d396f9a15b1f869d87fcac375f7acc385",
-     "contraparte": "0x8bc2ab7e073a4141df6129c1992951fe46041731",
-     "contraparte_etiqueta": "descubierta 2026-09-16 11:19 UTC: destino de una salida (EOA con delegación EIP-",
-     "cantidad": 28595.9,
-     "moneda": "USDT",
-     "sentido": "salida",
-     "fecha_cadena": "2026-12-11 17:51 UTC",
-     "valor_usd": 28580.57
-    }
-   ],
-   "titulo": "Monitor OrionX · Movimiento de −28.595,9 USDT en billetera vigilada (ETH 0x55903d69…69821e) · 2026-12-11 20:42 UTC",
-   "cuerpo": "**Destino de 27.308 USDC desde 0xad1618 (15-sep-2026)** (tipo `desvio`, rol declarado: destino de salida).\n\n- Red: **ETH**\n- Dirección: `0x55903d69ad9b048ccb20098bed207b1e6369821e`\n- Cambio: **-28,595.90000000 USDT** (≈US$ 28,580.57)\n- Saldo antes: 29,379.45015400 USDT\n- Saldo después: 783.55015400 USDT\n- Tx: 28,595.9 USDT → `0x8bc2ab7e073a4141df6129c1992951fe46041731` (descubierta 2026-09-16 11:19 UTC: destino de una salida (EOA con delegación EIP-) · https://etherscan.io/tx/0x3af8b46e070a91be2b4095d83eed097d396f9a15b1f869d87fcac375f7acc385 · 2026-12-11 17:51 UTC\n- Detectado: 2026-12-11 20:42 UTC (comparando dos chequeos del monitor)\n- Por qué se avisa: el cambio supera el umbral de aviso de la red (1.000 USDT)\n- Explorador: https://etherscan.io/address/0x55903d69ad9b048ccb20098bed207b1e6369821e\n- Monitor: https://afectados-orionx.github.io/orionx-monitor/#movimientos\n\nDato en cadena; la Fiscalía debe establecer responsabilidades.\n\n¿Tenías fondos en OrionX? Grupo de afectados, plantillas para denunciar y este monitor: https://afectados-orionx.github.io/"
-  },
-  {
-   "fecha": "2026-12-11 20:42 UTC",
-   "clase": "saldo",
-   "red": "ETH",
-   "direccion": "0xd5133f2ff49b776b7a7af60306e6fcd4067c863e",
-   "abreviada": "0xd5133f2f…7c863e",
-   "etiqueta": "Descubierta: destino de una salida",
-   "tipo": "descubierta",
-   "rol": null,
-   "moneda": "USDT",
-   "delta": 345121.331801,
-   "saldo_antes": 14100.761487,
-   "saldo_despues": 359222.093288,
-   "valor_usd": 344936.35,
-   "motivo": "el cambio supera el umbral de aviso de la red (≈US$ 50.000, el que rige para las direcciones descubiertas sin validar)",
-   "frio": false,
-   "explorador": "https://etherscan.io/address/0xd5133f2ff49b776b7a7af60306e6fcd4067c863e",
-   "monitor": "https://afectados-orionx.github.io/orionx-monitor/#movimientos",
-   "transacciones": [
-    {
-     "hash": "0x4ef0ef31c2cdc97f99e34f58204071b48356b70d2ae56dce2b83b3d7119524c7",
-     "hash_url": "https://etherscan.io/tx/0x4ef0ef31c2cdc97f99e34f58204071b48356b70d2ae56dce2b83b3d7119524c7",
-     "contraparte": "0x6c53fb0987fbc4ec49c2447e0ab06adcbbd281be",
-     "contraparte_etiqueta": null,
-     "cantidad": 100000.0001,
-     "moneda": "USDT",
-     "sentido": "entrada",
-     "fecha_cadena": null,
-     "valor_usd": 99946.4
-    },
-    {
-     "hash": "0xfe62290426532f87106b2658116c858541f7fd79c33bd579d6a76d114fb45352",
-     "hash_url": "https://etherscan.io/tx/0xfe62290426532f87106b2658116c858541f7fd79c33bd579d6a76d114fb45352",
-     "contraparte": "0x3c239ec08a24a9b92b1d15f55235d3a746361fd4",
-     "contraparte_etiqueta": null,
-     "cantidad": 29198.9201,
-     "moneda": "USDT",
-     "sentido": "entrada",
-     "fecha_cadena": null,
-     "valor_usd": 29183.27
-    },
-    {
-     "hash": "0xc2aa2fbd6792786a5a1047582cb837f7f295ba21b3d4d96879d0363c3654056d",
-     "hash_url": "https://etherscan.io/tx/0xc2aa2fbd6792786a5a1047582cb837f7f295ba21b3d4d96879d0363c3654056d",
-     "contraparte": "0x842f4c05ab5721d8e406c7d7b44561edac06c49a",
-     "contraparte_etiqueta": null,
-     "cantidad": 114841.1901,
-     "moneda": "USDT",
-     "sentido": "entrada",
-     "fecha_cadena": null,
-     "valor_usd": 114779.64
-    },
-    {
-     "hash": "0xf5a909fc0975442b54c9298b8b7ecc084189be1ba1e136a58cb959d7fa89d696",
-     "hash_url": "https://etherscan.io/tx/0xf5a909fc0975442b54c9298b8b7ecc084189be1ba1e136a58cb959d7fa89d696",
-     "contraparte": "0x78a99ea6392446329503aebebc25131dd92ae96b",
-     "contraparte_etiqueta": null,
-     "cantidad": 201081.220301,
-     "moneda": "USDT",
-     "sentido": "entrada",
-     "fecha_cadena": null,
-     "valor_usd": 200973.44
-    },
-    {
-     "hash": "0xcc15a5ac883de69b9e67f814c6be97bbf72da3f467564c55859c03875acb5342",
-     "hash_url": "https://etherscan.io/tx/0xcc15a5ac883de69b9e67f814c6be97bbf72da3f467564c55859c03875acb5342",
-     "contraparte": "0xc6bda9dcc30d7b789c7f61e4a150c3503580150d",
-     "contraparte_etiqueta": null,
-     "cantidad": 100000.0,
-     "moneda": "USDT",
-     "sentido": "salida",
-     "fecha_cadena": null,
-     "valor_usd": 99946.4
-    }
-   ],
-   "titulo": "Monitor OrionX · Movimiento de +345.121,33 USDT en billetera vigilada (ETH 0xd5133f2f…7c863e) · 2026-12-11 20:42 UTC",
-   "cuerpo": "**Descubierta: destino de una salida** (tipo `descubierta`).\n\n- Red: **ETH**\n- Dirección: `0xd5133f2ff49b776b7a7af60306e6fcd4067c863e`\n- Cambio: **+345,121.33180100 USDT** (≈US$ 344,936.35)\n- Saldo antes: 14,100.76148700 USDT\n- Saldo después: 359,222.09328800 USDT\n- Tx: 100,000.0001 USDT ← `0x6c53fb0987fbc4ec49c2447e0ab06adcbbd281be` · https://etherscan.io/tx/0x4ef0ef31c2cdc97f99e34f58204071b48356b70d2ae56dce2b83b3d7119524c7\n- Tx: 29,198.9201 USDT ← `0x3c239ec08a24a9b92b1d15f55235d3a746361fd4` · https://etherscan.io/tx/0xfe62290426532f87106b2658116c858541f7fd79c33bd579d6a76d114fb45352\n- Tx: 114,841.1901 USDT ← `0x842f4c05ab5721d8e406c7d7b44561edac06c49a` · https://etherscan.io/tx/0xc2aa2fbd6792786a5a1047582cb837f7f295ba21b3d4d96879d0363c3654056d\n- Tx: 201,081.220301 USDT ← `0x78a99ea6392446329503aebebc25131dd92ae96b` · https://etherscan.io/tx/0xf5a909fc0975442b54c9298b8b7ecc084189be1ba1e136a58cb959d7fa89d696\n- Tx: 100,000 USDT → `0xc6bda9dcc30d7b789c7f61e4a150c3503580150d` · https://etherscan.io/tx/0xcc15a5ac883de69b9e67f814c6be97bbf72da3f467564c55859c03875acb5342\n- Detectado: 2026-12-11 20:42 UTC (comparando dos chequeos del monitor)\n- Por qué se avisa: el cambio supera el umbral de aviso de la red (≈US$ 50.000, el que rige para las direcciones descubiertas sin validar)\n- Explorador: https://etherscan.io/address/0xd5133f2ff49b776b7a7af60306e6fcd4067c863e\n- Monitor: https://afectados-orionx.github.io/orionx-monitor/#movimientos\n\nDato en cadena; la Fiscalía debe establecer responsabilidades.\n\n¿Tenías fondos en OrionX? Grupo de afectados, plantillas para denunciar y este monitor: https://afectados-orionx.github.io/"
   }
  ]
 }
