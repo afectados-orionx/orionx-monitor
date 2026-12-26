@@ -1,6 +1,6 @@
 {
  "_nota": "Direcciones propuestas por el monitor a partir de movimientos reales: destinos de salidas y, en BTC/LTC, entradas gastadas junto a una vigilada (misma billetera) o posibles vueltos. NO están validadas: una persona debe confirmar la liga y, si corresponde, pasarlas a direcciones.json. 'seguir': true hace que el monitor consulte su saldo en cada corrida y avise de sus movimientos; se activa sola cuando el destino recibe US$ 10,000 o más de una dirección del caso, no tiene etiqueta pública de exchange y está a 2 saltos o menos ('salto': 1 = destino directo de una dirección de la lista). Vigilar no es afirmar: para publicarla como dirección del caso hay que validar la liga a mano.",
- "actualizado": "2026-12-25 23:52 UTC",
+ "actualizado": "2026-12-26 05:39 UTC",
  "direcciones": [
   {
    "red": "ETH",
@@ -2853,10 +2853,10 @@
    "motivo": "destino de una salida (EOA con delegación EIP-7702 a 0xd2e28229…0530fb)",
    "hash": "0xb1253e273b7fd88230eb8e9830bff64a56ebf9037327344d6c55423ecdc5fcb1",
    "desde": "2026-11-23 17:53 UTC",
-   "ultima": "2026-12-11 03:21 UTC",
-   "veces": 5,
+   "ultima": "2026-12-26 05:42 UTC",
+   "veces": 6,
    "salto": 2,
-   "valor_usd_max": 29978.58,
+   "valor_usd_max": 35451.89,
    "misma_billetera": false,
    "seguir": true,
    "explorer": "https://etherscan.io/address/0x549a5ea8599480d82ecd0cf09c109957096a0af7",
