@@ -1,98 +1,98 @@
 {
  "version": 3,
- "actualizado": "2026-12-27 01:22 UTC",
+ "actualizado": "2026-12-27 08:39 UTC",
  "precios": {
   "BTC": {
-   "usd": 49211,
-   "clp": 49708513
+   "clp": 50199573,
+   "usd": 49698
   },
   "XRP": {
-   "clp": 808.96,
-   "usd": 0.800869
+   "clp": 815.48,
+   "usd": 0.807325
   },
   "TRX": {
-   "clp": 289.26,
-   "usd": 0.286367
+   "clp": 289.42,
+   "usd": 0.286522
   },
   "LTC": {
-   "clp": 42443,
-   "usd": 42.02
+   "clp": 42580,
+   "usd": 42.15
   },
   "ETH": {
-   "usd": 1577.94,
-   "clp": 1593884
+   "clp": 1611216,
+   "usd": 1595.1
   },
   "BNB": {
-   "clp": 471021,
-   "usd": 466.31
+   "clp": 474581,
+   "usd": 469.84
   },
   "POL": {
-   "clp": 56.45,
-   "usd": 0.055885
+   "clp": 57.23,
+   "usd": 0.056655
   },
   "USDT": {
-   "clp": 1009.39,
-   "usd": 0.999299
+   "clp": 1009.44,
+   "usd": 0.999349
   },
   "USDC": {
-   "clp": 1009.77,
-   "usd": 0.999677
+   "clp": 1009.85,
+   "usd": 0.999751
   },
   "DAI": {
-   "clp": 1010.1,
-   "usd": 0.999996
+   "clp": 1010.15,
+   "usd": 1.0
   },
   "XAUT": {
-   "clp": 3660356,
-   "usd": 3623.75
+   "clp": 3661771,
+   "usd": 3625.15
   },
   "DOT": {
-   "clp": 541.21,
-   "usd": 0.535795
+   "clp": 551.22,
+   "usd": 0.545711
   },
   "ADA": {
-   "clp": 127.61,
-   "usd": 0.126333
+   "clp": 129.26,
+   "usd": 0.127972
   },
   "SOL": {
-   "clp": 60368,
-   "usd": 59.76
+   "clp": 61056,
+   "usd": 60.45
   },
   "BTCB": {
-   "usd": 49211,
-   "clp": 49708513
+   "clp": 50199573,
+   "usd": 49698
   },
   "DASH": {
-   "clp": 30044,
-   "usd": 29.74
+   "clp": 30549,
+   "usd": 30.24
   },
   "BCH": {
-   "clp": 186497,
-   "usd": 184.63
+   "clp": 189003,
+   "usd": 187.11
   },
   "XLM": {
-   "clp": 116.19,
-   "usd": 0.115026
+   "clp": 117.44,
+   "usd": 0.11627
   },
   "USDCOLD": {
-   "usd": 1.0000890393244537,
-   "clp": 1010.1923598563784
+   "usd": 1.0001019861481937,
+   "clp": 1010.2174242501806
   },
   "NFT": {
-   "usd": 1.6005181685348525e-07,
-   "clp": 0.00016166872769222412
+   "usd": 1.6006476853284053e-07,
+   "clp": 0.00016168372867973388
   },
   "HEX": {
-   "usd": 0.00041128,
-   "clp": 0.415439
+   "usd": 0.00040936,
+   "clp": 0.4135
   },
   "SAI": {
-   "usd": 8.28,
-   "clp": 8368.2
+   "usd": 8.37,
+   "clp": 8459.09
   },
   "PYUSD": {
-   "usd": 0.99978,
-   "clp": 1009.88
+   "usd": 0.999757,
+   "clp": 1009.86
   }
  },
  "precios_antiguos": false,
@@ -165,8 +165,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 65511298.64765752,
-   "valor_usd": 64855.621767439996
+   "valor_clp": 66158471.06083992,
+   "valor_usd": 65497.44346992
   },
   {
    "red": "BTC",
@@ -238,8 +238,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 174102912.55082813,
-   "valor_usd": 172360.38482058
+   "valor_clp": 175822838.79841495,
+   "valor_usd": 174066.09101243998
   },
   {
    "red": "BTC",
@@ -333,8 +333,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 914636639.1999999,
-   "valor_usd": 905482.3999999999
+   "valor_clp": 923672143.1999999,
+   "valor_usd": 914443.2
   },
   {
    "red": "BTC",
@@ -495,8 +495,8 @@
     "ledger": 101505944
    },
    "tokens_contratos": {},
-   "valor_clp": 1300.87401472,
-   "valor_usd": 1.2878630232580002
+   "valor_clp": 1311.3587093600001,
+   "valor_usd": 1.29824480065
   },
   {
    "red": "XRP",
@@ -515,8 +515,8 @@
     "ledger": 106867215
    },
    "tokens_contratos": {},
-   "valor_clp": 3007455.33016064,
-   "valor_usd": 2977.3755721054463
+   "valor_clp": 3031694.61115432,
+   "valor_usd": 3001.37692150655
   },
   {
    "red": "XRP",
@@ -535,8 +535,8 @@
     "ledger": 98481622
    },
    "tokens_contratos": {},
-   "valor_clp": 865.0168832000002,
-   "valor_usd": 0.8563652173550002
+   "valor_clp": 871.9886866,
+   "valor_usd": 0.863268585875
   },
   {
    "red": "XRP",
@@ -555,8 +555,8 @@
     "ledger": 105935609
    },
    "tokens_contratos": {},
-   "valor_clp": 808.9616179200001,
-   "valor_usd": 0.8008706017380001
+   "valor_clp": 815.4816309600001,
+   "valor_usd": 0.80732661465
   },
   {
    "red": "XRP",
@@ -575,8 +575,8 @@
     "ledger": 106632327
    },
    "tokens_contratos": {},
-   "valor_clp": 470780040.85555196,
-   "valor_usd": 466071.42570701276
+   "valor_clp": 474574401.350976,
+   "valor_usd": 469828.54094603995
   },
   {
    "red": "TRX",
@@ -628,8 +628,8 @@
    "congelada": {
     "USDT": false
    },
-   "valor_clp": 75627121.23623213,
-   "valor_usd": 74870.7632538107
+   "valor_clp": 75666407.6990779,
+   "valor_usd": 74908.81918870722
   },
   {
    "red": "LTC",
@@ -699,8 +699,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 24879054.91380649,
-   "valor_usd": 24631.102595908604
+   "valor_clp": 24959360.9836694,
+   "valor_usd": 24707.3054359245
   },
   {
    "red": "ETH",
@@ -732,9 +732,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:23 UTC",
-   "valor_clp": 63201329.65258564,
-   "valor_usd": 62569.168923966994
+   "congelada_fecha": "2026-12-27 08:40 UTC",
+   "valor_clp": 63385921.34431276,
+   "valor_usd": 62750.39515781238
   },
   {
    "red": "BSC",
@@ -764,8 +764,8 @@
    "cursor": {},
    "tokens_contratos": {},
    "inventario": null,
-   "valor_clp": 32367061.964293968,
-   "valor_usd": 32042.835548566116
+   "valor_clp": 32782155.294865936,
+   "valor_usd": 32455.025613266895
   },
   {
    "red": "POLYGON",
@@ -790,9 +790,9 @@
    "congelada": {
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:23 UTC",
-   "valor_clp": 17632992.29643542,
-   "valor_usd": 17456.61496302314
+   "congelada_fecha": "2026-12-27 08:40 UTC",
+   "valor_clp": 17757385.760481857,
+   "valor_usd": 17579.397077990514
   },
   {
    "red": "BTC",
@@ -1319,8 +1319,8 @@
     "ledger": 106836676
    },
    "tokens_contratos": {},
-   "valor_clp": 143245253.23996162,
-   "valor_usd": 141812.55280487888
+   "valor_clp": 144399771.4499158,
+   "valor_usd": 142955.73832074762
   },
   {
    "red": "XRP",
@@ -1341,8 +1341,8 @@
     "ledger": 106630929
    },
    "tokens_contratos": {},
-   "valor_clp": 15702978.85228032,
-   "valor_usd": 15545.921887913973
+   "valor_clp": 15829540.63792716,
+   "valor_usd": 15671.241349284523
   },
   {
    "red": "XRP",
@@ -1362,8 +1362,8 @@
     "ledger": 106555885
    },
    "tokens_contratos": {},
-   "valor_clp": 100962402.66712065,
-   "valor_usd": 99952.60391319008
+   "valor_clp": 101776132.47500932,
+   "valor_usd": 100758.34618922217
   },
   {
    "red": "ETH",
@@ -1391,9 +1391,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:23 UTC",
-   "valor_clp": 159388.64292891402,
-   "valor_usd": 157.794240500743
+   "congelada_fecha": "2026-12-27 08:41 UTC",
+   "valor_clp": 161121.842965366,
+   "valor_usd": 159.510240535589
   },
   {
    "red": "BSC",
@@ -1424,8 +1424,8 @@
    "cursor": {},
    "tokens_contratos": {},
    "inventario": null,
-   "valor_clp": 145392514.4701875,
-   "valor_usd": 143929.26303933153
+   "valor_clp": 147142793.42991447,
+   "valor_usd": 145681.2220682942
   },
   {
    "red": "ETH",
@@ -1453,9 +1453,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:23 UTC",
-   "valor_clp": 57957997.58116404,
-   "valor_usd": 57378.584048151075
+   "congelada_fecha": "2026-12-27 08:41 UTC",
+   "valor_clp": 57960995.75516645,
+   "valor_usd": 57381.58095374278
   },
   {
    "red": "ETH",
@@ -1484,7 +1484,7 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:23 UTC",
+   "congelada_fecha": "2026-12-27 08:41 UTC",
    "valor_clp": 0.0,
    "valor_usd": 0.0
   },
@@ -1519,9 +1519,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:23 UTC",
-   "valor_clp": 83773751.75157303,
-   "valor_usd": 82890.79800975048
+   "congelada_fecha": "2026-12-27 08:41 UTC",
+   "valor_clp": 84683648.61530535,
+   "valor_usd": 83791.78507658908
   },
   {
    "red": "ETH",
@@ -1550,9 +1550,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:23 UTC",
-   "valor_clp": 140135.54786444388,
-   "valor_usd": 138.7337387233128
+   "congelada_fecha": "2026-12-27 08:41 UTC",
+   "valor_clp": 141659.37902162873,
+   "valor_usd": 140.2424476176986
   },
   {
    "red": "ETH",
@@ -1578,9 +1578,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:23 UTC",
-   "valor_clp": 235208491.0851124,
-   "valor_usd": 232855.89311782617
+   "congelada_fecha": "2026-12-27 08:41 UTC",
+   "valor_clp": 237326121.81408727,
+   "valor_usd": 234952.52880133552
   },
   {
    "red": "ETH",
@@ -1606,9 +1606,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:23 UTC",
-   "valor_clp": 161936035.3779662,
-   "valor_usd": 160316.1507765358
+   "congelada_fecha": "2026-12-27 08:41 UTC",
+   "valor_clp": 163696938.53351006,
+   "valor_usd": 162059.57901038838
   },
   {
    "red": "ETH",
@@ -1634,9 +1634,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:23 UTC",
-   "valor_clp": 26603956.426948648,
-   "valor_usd": 26337.830735716576
+   "congelada_fecha": "2026-12-27 08:41 UTC",
+   "valor_clp": 26893249.577535346,
+   "valor_usd": 26624.25298727968
   },
   {
    "red": "ETH",
@@ -1664,9 +1664,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 3.8253216e-11,
-   "valor_usd": 3.787056e-14
+   "congelada_fecha": "2026-12-27 08:41 UTC",
+   "valor_clp": 3.8669183999999995e-11,
+   "valor_usd": 3.828239999999999e-14
   },
   {
    "red": "ETH",
@@ -1694,9 +1694,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 11670530.92352,
-   "valor_usd": 11553.787987
+   "congelada_fecha": "2026-12-27 08:41 UTC",
+   "valor_clp": 11797225.58248,
+   "valor_usd": 11679.2252474
   },
   {
    "red": "ETH",
@@ -1722,9 +1722,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 24693.730333475338,
-   "valor_usd": 24.44671308727867
+   "congelada_fecha": "2026-12-27 08:41 UTC",
+   "valor_clp": 24962.25158981507,
+   "valor_usd": 24.71256958155456
   },
   {
    "red": "ETH",
@@ -1750,9 +1750,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 14184.701219035238,
-   "valor_usd": 14.042808344132519
+   "congelada_fecha": "2026-12-27 08:41 UTC",
+   "valor_clp": 14338.842995973284,
+   "valor_usd": 14.19542044739827
   },
   {
    "red": "ETH",
@@ -1778,9 +1778,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 9718.380069465986,
-   "valor_usd": 9.621180245202265
+   "congelada_fecha": "2026-12-27 08:41 UTC",
+   "valor_clp": 9802.940775697796,
+   "valor_usd": 9.704891699151336
   },
   {
    "red": "ETH",
@@ -1805,17 +1805,16 @@
    "tokens_sin_precio": [
     "EUDT",
     "USDT",
-    "UಽDT",
     "ꓴᎠ឵SⲦ",
-    "ꓴ឵ՏᎠ឵Ⲧ"
+    "ꓴᎠᵹSⲦ"
    ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 320832633.5015001,
-   "valor_usd": 317625.22382884246
+   "congelada_fecha": "2026-12-27 08:41 UTC",
+   "valor_clp": 320863173.11855155,
+   "valor_usd": 317655.607467191
   },
   {
    "red": "ETH",
@@ -1841,9 +1840,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 277.04734448847375,
-   "valor_usd": 0.27427597413747945
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 280.05997563018434,
+   "valor_usd": 0.27725870840887074
   },
   {
    "red": "ETH",
@@ -1865,18 +1864,13 @@
    "cursor": {},
    "tokens_contratos": {},
    "inventario": "2026-12-19 22:02 UTC",
-   "tokens_sin_precio": [
-    "EUDT",
-    "USDT",
-    "ꓴᎠ឵SⲦ"
-   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 16689685.813355759,
-   "valor_usd": 16522.86170019282
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 16696752.459009564,
+   "valor_usd": 16529.777230806754
   },
   {
    "red": "ETH",
@@ -1902,9 +1896,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 4357.345854843538,
-   "valor_usd": 4.313758292506372
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 4404.723684998375,
+   "valor_usd": 4.360665952263503
   },
   {
    "red": "ETH",
@@ -1930,9 +1924,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 1.5289302834134904,
-   "valor_usd": 0.0015136366476362667
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 1.544463355044878,
+   "valor_usd": 0.0015290156211646886
   },
   {
    "red": "ETH",
@@ -1958,9 +1952,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 719.577480831268,
-   "valor_usd": 0.7123793817235129
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 727.3929266871015,
+   "valor_usd": 0.7201172687645989
   },
   {
    "red": "ETH",
@@ -1986,9 +1980,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 729.2509602261039,
-   "valor_usd": 0.7219560897651136
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 737.1808833840242,
+   "valor_usd": 0.72980731763206
   },
   {
    "red": "ETH",
@@ -2014,9 +2008,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 304.4902530743218,
-   "valor_usd": 0.30144443101690993
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 307.7107186777277,
+   "valor_usd": 0.3046328939713597
   },
   {
    "red": "BTC",
@@ -2059,8 +2053,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 249400.03684925,
-   "valor_usd": 246.90388975
+   "valor_clp": 251863.80763425,
+   "valor_usd": 249.3472905
   },
   {
    "red": "POLYGON",
@@ -2086,9 +2080,9 @@
    "congelada": {
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:24 UTC",
-   "valor_clp": 8394427.55804241,
-   "valor_usd": 8310.454979833577
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 8463596.17219868,
+   "valor_usd": 8378.720027744384
   },
   {
    "red": "TRX",
@@ -2125,8 +2119,8 @@
    "congelada": {
     "USDT": false
    },
-   "valor_clp": 765467.8036592344,
-   "valor_usd": 757.812067103934
+   "valor_clp": 765613.6281443033,
+   "valor_usd": 757.9474395797183
   },
   {
    "red": "XLM",
@@ -2146,8 +2140,8 @@
     "pt": "283988988573237327"
    },
    "tokens_contratos": {},
-   "valor_clp": 33210306.379261527,
-   "valor_usd": 32877.60307755346
+   "valor_clp": 33567590.85274528,
+   "valor_usd": 33233.17258556448
   },
   {
    "red": "XLM",
@@ -2167,8 +2161,8 @@
     "pt": "283989121716736075"
    },
    "tokens_contratos": {},
-   "valor_clp": 25525109.04238844,
-   "valor_usd": 25269.39661511122
+   "valor_clp": 25799714.312230814,
+   "valor_usd": 25542.68377965835
   },
   {
    "red": "XLM",
@@ -2188,8 +2182,8 @@
     "pt": "283989349350494262"
    },
    "tokens_contratos": {},
-   "valor_clp": 19172638.25055988,
-   "valor_usd": 18980.565344770643
+   "valor_clp": 19378902.109869633,
+   "valor_usd": 19185.839137555708
   },
   {
    "red": "DASH",
@@ -2217,8 +2211,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 2312657.37768996,
-   "valor_usd": 2289.2567704865996
+   "valor_clp": 2351530.0968929096,
+   "valor_usd": 2327.7446112815996
   },
   {
    "red": "DASH",
@@ -2244,8 +2238,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 3103852.1640546,
-   "valor_usd": 3072.4458580409996
+   "valor_clp": 3156023.82371535,
+   "valor_usd": 3124.100966616
   },
   {
    "red": "DASH",
@@ -2276,8 +2270,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 20932490.75837668,
-   "valor_usd": 20720.6854997378
+   "valor_clp": 21284338.309734028,
+   "valor_usd": 21069.0494119728
   },
   {
    "red": "BCH",
@@ -2310,8 +2304,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 1850178.26273062,
-   "valor_usd": 1831.6563411098
+   "valor_clp": 1875039.5029993802,
+   "valor_usd": 1856.2596435306002
   },
   {
    "red": "BCH",
@@ -2333,8 +2327,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 2558608.2921,
-   "valor_usd": 2532.994359
+   "valor_clp": 2592988.8579,
+   "valor_usd": 2567.0182230000005
   },
   {
    "red": "ETH",
@@ -2356,18 +2350,13 @@
    "cursor": {},
    "tokens_contratos": {},
    "inventario": "2026-12-19 22:07 UTC",
-   "tokens_sin_precio": [
-    "EUDT",
-    "USDC",
-    "ꓴᎠ឵SC"
-   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:25 UTC",
-   "valor_clp": 414998087.5302399,
-   "valor_usd": 410849.6644346512
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 415049870.1570569,
+   "valor_usd": 410899.9329331704
   },
   {
    "red": "ETH",
@@ -2393,9 +2382,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:25 UTC",
-   "valor_clp": 3493.5525823740004,
-   "valor_usd": 3.4586057466109392
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 3531.5417041405194,
+   "valor_usd": 3.496217870400084
   },
   {
    "red": "ETH",
@@ -2421,9 +2410,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:25 UTC",
-   "valor_clp": 19159656.03245103,
-   "valor_usd": 18968.148651095828
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 19161174.158208452,
+   "valor_usd": 18969.552929455145
   },
   {
    "red": "ETH",
@@ -2449,9 +2438,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:25 UTC",
-   "valor_clp": 8046.502803086295,
-   "valor_usd": 7.966011725509503
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 8134.001006583596,
+   "valor_usd": 8.052641610809161
   },
   {
    "red": "ETH",
@@ -2477,9 +2466,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:25 UTC",
-   "valor_clp": 3498.4083833497198,
-   "valor_usd": 3.4634129738568533
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 3536.450307417103,
+   "valor_usd": 3.5010773759452616
   },
   {
    "red": "ETH",
@@ -2505,9 +2494,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:25 UTC",
-   "valor_clp": 2778.073723883509,
-   "valor_usd": 2.750284002439991
+   "congelada_fecha": "2026-12-27 08:42 UTC",
+   "valor_clp": 2808.2659204866604,
+   "valor_usd": 2.7801765772670435
   },
   {
    "red": "ETH",
@@ -2533,9 +2522,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:25 UTC",
-   "valor_clp": 50881.337883074455,
-   "valor_usd": 50.37236177891724
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 51431.08788353032,
+   "valor_usd": 50.91665630879395
   },
   {
    "red": "ETH",
@@ -2557,20 +2546,13 @@
    "cursor": {},
    "tokens_contratos": {},
    "inventario": "2026-12-20 00:49 UTC",
-   "tokens_sin_precio": [
-    "EUDT",
-    "USDT",
-    "UಽDT",
-    "ꓴᎠ឵SⲦ",
-    "ꓴ឵ՏᎠ឵Ⲧ"
-   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:25 UTC",
-   "valor_clp": 81120728.43233727,
-   "valor_usd": 80309.75416967188
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 81124817.60629588,
+   "valor_usd": 80313.84263711532
   },
   {
    "red": "ETH",
@@ -2596,9 +2578,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:25 UTC",
-   "valor_clp": 6274.6652711120405,
-   "valor_usd": 6.211898304957282
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 6342.896396136769,
+   "valor_usd": 6.279452315194089
   },
   {
    "red": "ETH",
@@ -2620,18 +2602,13 @@
    "cursor": {},
    "tokens_contratos": {},
    "inventario": "2026-12-19 22:07 UTC",
-   "tokens_sin_precio": [
-    "UಽDT",
-    "ꓴᎠ឵SⲦ",
-    "ꓴ឵ՏᎠ឵Ⲧ"
-   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:25 UTC",
-   "valor_clp": 5326.800615529661,
-   "valor_usd": 5.273515364523938
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 5384.7245976189215,
+   "valor_usd": 5.330864518265671
   },
   {
    "red": "ETH",
@@ -2657,9 +2634,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:25 UTC",
-   "valor_clp": 79.69420000000001,
-   "valor_usd": 0.07889700000000001
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 80.5608,
+   "valor_usd": 0.07975499999999999
   },
   {
    "red": "ETH",
@@ -2685,9 +2662,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:25 UTC",
-   "valor_clp": 80.03208915118738,
-   "valor_usd": 0.07923150916580167
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 80.90236338015785,
+   "valor_usd": 0.08009314693231062
   },
   {
    "red": "ETH",
@@ -2713,9 +2690,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 2691.6380383642545,
-   "valor_usd": 2.66471294413928
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 2720.907088358438,
+   "valor_usd": 2.6936915327557225
   },
   {
    "red": "ETH",
@@ -2738,17 +2715,16 @@
    "tokens_contratos": {},
    "inventario": "2026-12-19 22:08 UTC",
    "tokens_sin_precio": [
-    "EUDT",
     "USDT",
-    "ꓴᎠ឵SⲦ"
+    "U⁯S⁯DΤ"
    ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 183380810.08771902,
-   "valor_usd": 181547.60047764532
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 183391195.47390893,
+   "valor_usd": 181557.7456746866
   },
   {
    "red": "ETH",
@@ -2774,9 +2750,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 47212.02180388254,
-   "valor_usd": 46.739750566098934
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 47722.178542500085,
+   "valor_usd": 47.24484473739712
   },
   {
    "red": "ETH",
@@ -2802,9 +2778,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 471.7019084563887,
-   "valor_usd": 0.46698340250912784
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 476.7723570997957,
+   "valor_usd": 0.47200351358263487
   },
   {
    "red": "ETH",
@@ -2830,9 +2806,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 9734.762544589763,
-   "valor_usd": 9.637383404068283
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 9840.618996140083,
+   "valor_usd": 9.742189353099178
   },
   {
    "red": "ETH",
@@ -2858,9 +2834,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 478.31141201351835,
-   "valor_usd": 0.47352679528962716
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 483.44985977275974,
+   "valor_usd": 0.4786142199476695
   },
   {
    "red": "ETH",
@@ -2882,16 +2858,13 @@
    "cursor": {},
    "tokens_contratos": {},
    "inventario": "2026-12-19 22:08 UTC",
-   "tokens_sin_precio": [
-    "USDT"
-   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 7427.806271175635,
-   "valor_usd": 7.3535041771637415
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 7508.550269581636,
+   "valor_usd": 7.433446885103176
   },
   {
    "red": "ETH",
@@ -2917,9 +2890,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 175423.657677106,
-   "valor_usd": 173.67010006663799
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 175435.26340017398,
+   "valor_usd": 173.681122201374
   },
   {
    "red": "ETH",
@@ -2945,9 +2918,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 15.878771146342205,
-   "valor_usd": 0.015719932029344182
+   "congelada_fecha": "2026-12-27 08:43 UTC",
+   "valor_clp": 16.051437953655913,
+   "valor_usd": 0.01589088531883779
   },
   {
    "red": "ETH",
@@ -2973,9 +2946,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 28.397903328233554,
-   "valor_usd": 0.028113832360292752
+   "congelada_fecha": "2026-12-27 08:44 UTC",
+   "valor_clp": 28.706704006629813,
+   "valor_usd": 0.028419568550073493
   },
   {
    "red": "ETH",
@@ -3001,7 +2974,7 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
+   "congelada_fecha": "2026-12-27 08:44 UTC",
    "valor_clp": 0.0,
    "valor_usd": 0.0
   },
@@ -3029,9 +3002,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 3150.8059354515185,
-   "valor_usd": 3.1192876757570622
+   "congelada_fecha": "2026-12-27 08:44 UTC",
+   "valor_clp": 3185.06800751777,
+   "valor_usd": 3.1532097364919385
   },
   {
    "red": "ETH",
@@ -3057,9 +3030,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 341616622.6988294,
-   "valor_usd": 338201.43794064154
+   "congelada_fecha": "2026-12-27 08:44 UTC",
+   "valor_clp": 341633550.62362826,
+   "valor_usd": 338218.36580571823
   },
   {
    "red": "ETH",
@@ -3073,7 +3046,7 @@
    "moneda": "ETH",
    "saldo": 0.16669794323543222,
    "tokens": {
-    "USDT": 43.94537,
+    "USDT": 43.947021,
     "USDC": 0.455605,
     "PYUSD": 0.0
    },
@@ -3090,9 +3063,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 310515.25784101366,
-   "valor_usd": 307.4093746841329
+   "congelada_fecha": "2026-12-27 08:44 UTC",
+   "valor_clp": 313408.3668955101,
+   "valor_usd": 310.27379229852187
   },
   {
    "red": "ETH",
@@ -3118,9 +3091,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:26 UTC",
-   "valor_clp": 5006.981366333794,
-   "valor_usd": 4.956895344175504
+   "congelada_fecha": "2026-12-27 08:44 UTC",
+   "valor_clp": 5061.425875499972,
+   "valor_usd": 5.010799554806651
   },
   {
    "red": "ETH",
@@ -3146,9 +3119,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:27 UTC",
-   "valor_clp": 40853.240308644214,
-   "valor_usd": 40.44482527776743
+   "congelada_fecha": "2026-12-27 08:44 UTC",
+   "valor_clp": 40855.26407763432,
+   "valor_usd": 40.44684904566948
   },
   {
    "red": "ETH",
@@ -3174,9 +3147,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:27 UTC",
-   "valor_clp": 815362.8218587538,
-   "valor_usd": 807.2065540074291
+   "congelada_fecha": "2026-12-27 08:44 UTC",
+   "valor_clp": 824229.1268979383,
+   "valor_usd": 815.9848712515847
   },
   {
    "red": "ETH",
@@ -3202,7 +3175,7 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:27 UTC",
+   "congelada_fecha": "2026-12-27 08:44 UTC",
    "valor_clp": 0.0,
    "valor_usd": 0.0
   },
@@ -3226,13 +3199,16 @@
    "cursor": {},
    "tokens_contratos": {},
    "inventario": "2026-12-19 22:09 UTC",
+   "tokens_sin_precio": [
+    "U⁯S⁯Dꓚ"
+   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:27 UTC",
-   "valor_clp": 39438729.937699184,
-   "valor_usd": 39044.47125267327
+   "congelada_fecha": "2026-12-27 08:44 UTC",
+   "valor_clp": 39457688.215798855,
+   "valor_usd": 39063.18181312889
   },
   {
    "red": "ETH",
@@ -3258,9 +3234,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:27 UTC",
-   "valor_clp": 319146.53113849036,
-   "valor_usd": 315.95595246141477
+   "congelada_fecha": "2026-12-27 08:44 UTC",
+   "valor_clp": 319215.9822684049,
+   "valor_usd": 316.0248688181559
   },
   {
    "red": "ETH",
@@ -3286,9 +3262,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:27 UTC",
-   "valor_clp": 296.2261333341002,
-   "valor_usd": 0.29326291300572066
+   "congelada_fecha": "2026-12-27 08:44 UTC",
+   "valor_clp": 299.4473158937762,
+   "valor_usd": 0.29645212906411206
   },
   {
    "red": "ETH",
@@ -3314,9 +3290,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:27 UTC",
-   "valor_clp": 3334989.023604887,
-   "valor_usd": 3301.6488516817326
+   "congelada_fecha": "2026-12-27 08:44 UTC",
+   "valor_clp": 3335446.0912809563,
+   "valor_usd": 3302.102062795611
   },
   {
    "red": "ETH",
@@ -3342,9 +3318,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:27 UTC",
-   "valor_clp": 406544.96890926675,
-   "valor_usd": 402.4802076373552
+   "congelada_fecha": "2026-12-27 08:44 UTC",
+   "valor_clp": 407414.7077134574,
+   "valor_usd": 403.34147655730453
   },
   {
    "red": "ETH",
@@ -3359,7 +3335,7 @@
    "saldo": 0.08249669337486097,
    "tokens": {
     "USDT": 4951.2821,
-    "USDC": 19828.791396
+    "USDC": 19828.792664
    },
    "tx": 13,
    "ultima": "13 tx enviadas (nonce)",
@@ -3370,9 +3346,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-27 01:27 UTC",
-   "valor_clp": 25151783.48648102,
-   "valor_usd": 24900.37277997092
+   "congelada_fecha": "2026-12-27 08:44 UTC",
+   "valor_clp": 25155048.46707707,
+   "valor_usd": 24903.504585581806
   }
  ],
  "eventos": [
@@ -9258,26 +9234,26 @@
   }
  ],
  "errores": [
-  "BSC: bloques 141274244-141303628 no revisados (el monitor estuvo detenido)"
+  "BSC: bloques 141303778-141361921 no revisados (el monitor estuvo detenido)"
  ],
  "cursores": {
   "ETH": {
-   "bloque": 26718363,
-   "fecha": "2026-12-27 01:22 UTC",
-   "logs": 96
+   "bloque": 26720532,
+   "fecha": "2026-12-27 08:39 UTC",
+   "logs": 17
   },
   "BSC": {
-   "bloque": 141303777,
-   "fecha": "2026-12-27 01:22 UTC",
+   "bloque": 141362120,
+   "fecha": "2026-12-27 08:39 UTC",
    "logs": 0,
    "hueco": [
-    141274244,
-    141303628
+    141303778,
+    141361921
    ]
   },
   "POLYGON": {
-   "bloque": 99752691,
-   "fecha": "2026-12-27 01:22 UTC",
+   "bloque": 99770189,
+   "fecha": "2026-12-27 08:39 UTC",
    "logs": 0
   }
  },
@@ -9286,33 +9262,33 @@
    "0x6b175474e89094c44da98b954eedeac495271d0f": {
     "simbolo": "DAI",
     "decimales": 18,
-    "precio_usd": 0.999996,
+    "precio_usd": 1.0,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:24 UTC",
+    "precio_fecha": "2026-12-27 08:41 UTC",
     "visto": "2026-09-15 18:55 UTC"
    },
    "0x68749665ff8d2d112fa859aa293f07a622782f38": {
     "simbolo": "XAUT",
     "decimales": 6,
-    "precio_usd": 3623.75,
+    "precio_usd": 3625.15,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:24 UTC",
+    "precio_fecha": "2026-12-27 08:41 UTC",
     "visto": "2026-09-15 18:55 UTC"
    },
    "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": {
     "simbolo": "USDC",
     "decimales": 6,
-    "precio_usd": 0.999677,
+    "precio_usd": 0.999751,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:27 UTC",
+    "precio_fecha": "2026-12-27 08:44 UTC",
     "visto": "2026-09-15 18:55 UTC"
    },
    "0xdac17f958d2ee523a2206206994597c13d831ec7": {
     "simbolo": "USDT",
     "decimales": 6,
-    "precio_usd": 0.999299,
+    "precio_usd": 0.999349,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:27 UTC",
+    "precio_fecha": "2026-12-27 08:44 UTC",
     "visto": "2026-09-15 18:55 UTC"
    },
    "0xc581b735a1688071a1746c968e0798d642ede491": {
@@ -9326,17 +9302,17 @@
    "0x2b591e99afe9f32eaa6214f7b7629768c40eeb39": {
     "simbolo": "HEX",
     "decimales": 8,
-    "precio_usd": 0.00041128,
+    "precio_usd": 0.00040936,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:23 UTC",
+    "precio_fecha": "2026-12-27 08:40 UTC",
     "visto": "2026-09-15 18:55 UTC"
    },
    "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359": {
     "simbolo": "SAI",
     "decimales": 18,
-    "precio_usd": 8.28,
+    "precio_usd": 8.37,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:23 UTC",
+    "precio_fecha": "2026-12-27 08:41 UTC",
     "visto": "2026-09-15 18:56 UTC"
    },
    "0x8b3c55b6c02f89a80e40cbebc6363a5317255ace": {
@@ -11174,9 +11150,9 @@
    "0x6c3ea9036406852006290770bedfcaba0e23a0e8": {
     "simbolo": "PYUSD",
     "decimales": 6,
-    "precio_usd": 0.99978,
+    "precio_usd": 0.999757,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:26 UTC",
+    "precio_fecha": "2026-12-27 08:44 UTC",
     "visto": "2026-09-22 22:21 UTC"
    },
    "0x4a220e6096b25eadb88358cb44068a3248254675": {
@@ -29857,7 +29833,7 @@
     "visto": "2026-12-22 21:58 UTC",
     "precio_usd": null,
     "precio_fuente": "sin precio",
-    "precio_fecha": "2026-12-25 05:48 UTC"
+    "precio_fecha": "2026-12-27 08:43 UTC"
    },
    "0x8b38a0c4845f4fbdddd701f834e4d31660d6ff1f": {
     "simbolo": "UಽDT",
@@ -30329,7 +30305,7 @@
     "visto": "2026-12-24 11:27 UTC",
     "precio_usd": null,
     "precio_fuente": "sin precio",
-    "precio_fecha": "2026-12-26 05:44 UTC"
+    "precio_fecha": "2026-12-27 08:44 UTC"
    },
    "0x35c2b2d647ad91fdb810872d8d6a040f684f8d66": {
     "simbolo": "UಽDT",
@@ -30954,6 +30930,30 @@
     "precio_usd": null,
     "precio_fuente": "sin precio",
     "precio_fecha": "2026-12-27 01:26 UTC"
+   },
+   "0xfab71537906eebeda1557ea5835cea801d5ae772": {
+    "simbolo": "ꓴᎠᵹSⲦ",
+    "decimales": 6,
+    "visto": "2026-12-27 08:41 UTC",
+    "precio_usd": null,
+    "precio_fuente": "sin precio",
+    "precio_fecha": "2026-12-27 08:41 UTC"
+   },
+   "0xd38d087aec89e04e060c04135ee6af5a7b93c9ea": {
+    "simbolo": "USDT",
+    "decimales": 6,
+    "visto": "2026-12-27 08:41 UTC",
+    "precio_usd": null,
+    "precio_fuente": "sin precio",
+    "precio_fecha": "2026-12-27 08:41 UTC"
+   },
+   "0x7217fb1c2aaa4619fae6de9c90a673e76cc58cba": {
+    "simbolo": "USDT",
+    "decimales": 6,
+    "visto": "2026-12-27 08:43 UTC",
+    "precio_usd": null,
+    "precio_fuente": "sin precio",
+    "precio_fecha": "2026-12-27 08:43 UTC"
    }
   },
   "BSC": {
@@ -30961,89 +30961,89 @@
     "simbolo": "ETH",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 1577.94,
+    "precio_usd": 1595.1,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:23 UTC"
+    "precio_fecha": "2026-12-27 08:41 UTC"
    },
    "0x570a5d26f7765ecb712c0924e4de545b89fd43df": {
     "simbolo": "SOL",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 59.76,
+    "precio_usd": 60.45,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:23 UTC"
+    "precio_fecha": "2026-12-27 08:41 UTC"
    },
    "0x4338665cbb7b2485a8855a139b75d5e34ab0db94": {
     "simbolo": "LTC",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 42.02,
+    "precio_usd": 42.15,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:23 UTC"
+    "precio_fecha": "2026-12-27 08:41 UTC"
    },
    "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47": {
     "simbolo": "ADA",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.126333,
+    "precio_usd": 0.127972,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:23 UTC"
+    "precio_fecha": "2026-12-27 08:41 UTC"
    },
    "0x1af3f329e8be154074d8769d1ffa4ee058b1dbc3": {
     "simbolo": "DAI",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.999996,
+    "precio_usd": 1.0,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:23 UTC"
+    "precio_fecha": "2026-12-27 08:41 UTC"
    },
    "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d": {
     "simbolo": "USDC",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.999677,
+    "precio_usd": 0.999751,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:23 UTC"
+    "precio_fecha": "2026-12-27 08:41 UTC"
    },
    "0xce7de646e7208a4ef112cb6ed5038fa6cc6b12e3": {
     "simbolo": "TRX",
     "decimales": 6,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.286367,
+    "precio_usd": 0.286522,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:23 UTC"
+    "precio_fecha": "2026-12-27 08:41 UTC"
    },
    "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c": {
     "simbolo": "BTCB",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 49211,
+    "precio_usd": 49698,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:23 UTC"
+    "precio_fecha": "2026-12-27 08:41 UTC"
    },
    "0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe": {
     "simbolo": "XRP",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.800869,
+    "precio_usd": 0.807325,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:23 UTC"
+    "precio_fecha": "2026-12-27 08:41 UTC"
    },
    "0x55d398326f99059ff775485246999027b3197955": {
     "simbolo": "USDT",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.999299,
+    "precio_usd": 0.999349,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:23 UTC"
+    "precio_fecha": "2026-12-27 08:41 UTC"
    },
    "0x7083609fce4d1d8dc0c979aab8c869ea2c873402": {
     "simbolo": "DOT",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.535795,
+    "precio_usd": 0.545711,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:23 UTC"
+    "precio_fecha": "2026-12-27 08:41 UTC"
    },
    "0x4af9b7e850441240e41bab65af30a117e6777777": {
     "simbolo": "索拉拉",
@@ -31066,33 +31066,33 @@
    "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359": {
     "simbolo": "USDC",
     "decimales": 6,
-    "precio_usd": 0.999677,
+    "precio_usd": 0.999751,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:24 UTC",
+    "precio_fecha": "2026-12-27 08:42 UTC",
     "visto": "2026-09-15 18:55 UTC"
    },
    "0x8f3cf7ad23cd3cadbd9735aff958023239c6a063": {
     "simbolo": "DAI",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.999996,
+    "precio_usd": 1.0,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:24 UTC"
+    "precio_fecha": "2026-12-27 08:42 UTC"
    },
    "0x2791bca1f2de4661ed88a30c99a7a9449aa84174": {
     "simbolo": "USDC",
     "decimales": 6,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.999677,
+    "precio_usd": 0.999751,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-27 01:24 UTC"
+    "precio_fecha": "2026-12-27 08:42 UTC"
    }
   }
  },
  "descubiertas": 200,
  "descubiertas_seguidas": 36,
- "total_clp": 3280154759.3597097,
- "total_usd": 3247282.84891179,
+ "total_clp": 3306725667.725298,
+ "total_usd": 3273628.0910639325,
  "resumen_discord": {
   "fecha": "2026-12-26",
   "hasta": "2026-12-27 01:22 UTC"
