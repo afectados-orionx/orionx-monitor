@@ -1,86 +1,86 @@
 {
  "version": 3,
- "actualizado": "2026-12-29 18:43 UTC",
+ "actualizado": "2026-12-30 00:24 UTC",
  "precios": {
   "BTC": {
-   "usd": 47796,
-   "clp": 49034543
+   "clp": 49284707,
+   "usd": 48046
   },
   "XRP": {
-   "clp": 763.85,
-   "usd": 0.744553
+   "usd": 0.749634,
+   "clp": 768.96
   },
   "TRX": {
-   "clp": 293.6,
-   "usd": 0.28618
+   "clp": 292.36,
+   "usd": 0.285013
   },
   "LTC": {
-   "clp": 40400,
-   "usd": 39.38
+   "clp": 40362,
+   "usd": 39.35
   },
   "ETH": {
-   "usd": 1530.2,
-   "clp": 1569863
+   "clp": 1577789,
+   "usd": 1538.14
   },
   "BNB": {
-   "usd": 455.98,
-   "clp": 467800
+   "clp": 468478,
+   "usd": 456.7
   },
   "POL": {
-   "clp": 55.31,
-   "usd": 0.053913
+   "clp": 55.61,
+   "usd": 0.054208
   },
   "USDT": {
-   "clp": 1025.16,
-   "usd": 0.999258
+   "usd": 0.999321,
+   "clp": 1025.08
   },
   "USDC": {
-   "clp": 1025.65,
-   "usd": 0.999741
+   "clp": 1025.52,
+   "usd": 0.999746
   },
   "DAI": {
-   "clp": 1025.9,
-   "usd": 0.999976
+   "clp": 1025.79,
+   "usd": 1.0
   },
   "XAUT": {
-   "clp": 3630688,
-   "usd": 3538.96
+   "clp": 3626297,
+   "usd": 3535.16
   },
   "DOT": {
-   "clp": 528.42,
-   "usd": 0.515072
+   "clp": 532.46,
+   "usd": 0.519077
   },
   "ADA": {
-   "usd": 0.121603,
-   "clp": 124.75
+   "clp": 126.1,
+   "usd": 0.122933
   },
   "SOL": {
-   "usd": 58.87,
-   "clp": 60399
+   "clp": 60901,
+   "usd": 59.37
   },
   "BTCB": {
-   "usd": 47796,
-   "clp": 49034543
+   "clp": 49284707,
+   "usd": 48046
   },
   "DASH": {
-   "clp": 29606,
-   "usd": 28.86
+   "clp": 29882,
+   "usd": 29.13
   },
   "BCH": {
-   "clp": 182806,
-   "usd": 178.19
+   "clp": 183605,
+   "usd": 178.99
   },
   "XLM": {
-   "clp": 111.96,
-   "usd": 0.109135
+   "clp": 113.24,
+   "usd": 0.110394
   },
   "USDCOLD": {
-   "usd": 1.0004489587059413,
-   "clp": 1026.388336976953
+   "usd": 0.9973775779967046,
+   "clp": 1023.087749341667
   },
   "NFT": {
-   "usd": 1.5987848558190238e-07,
-   "clp": 0.00016402377303391762
+   "usd": 1.5940533571073628e-07,
+   "clp": 0.00016351445003698377
   }
  },
  "precios_antiguos": false,
@@ -153,8 +153,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 64623067.49196872,
-   "valor_usd": 62990.78047584
+   "valor_clp": 64952760.88905128,
+   "valor_usd": 63320.25773584
   },
   {
    "red": "BTC",
@@ -226,8 +226,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 171742348.27541155,
-   "valor_usd": 167404.38017688
+   "valor_clp": 172618541.87660345,
+   "valor_usd": 168279.99937188
   },
   {
    "red": "BTC",
@@ -321,8 +321,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 902235591.1999999,
-   "valor_usd": 879446.3999999999
+   "valor_clp": 906838608.8,
+   "valor_usd": 884046.3999999999
   },
   {
    "red": "BTC",
@@ -483,8 +483,8 @@
     "ledger": 101505944
    },
    "tokens_contratos": {},
-   "valor_clp": 1228.3334357,
-   "valor_usd": 1.197302277346
+   "valor_clp": 1236.55073472,
+   "valor_usd": 1.2054729419880001
   },
   {
    "red": "XRP",
@@ -503,8 +503,8 @@
     "ledger": 106867215
    },
    "tokens_contratos": {},
-   "valor_clp": 2839750.7342059,
-   "valor_usd": 2768.010641363102
+   "valor_clp": 2858748.08480064,
+   "valor_usd": 2786.900179204956
   },
   {
    "red": "XRP",
@@ -523,8 +523,8 @@
     "ledger": 98481622
    },
    "tokens_contratos": {},
-   "valor_clp": 816.7809857500001,
-   "valor_usd": 0.796146800135
+   "valor_clp": 822.2450832000001,
+   "valor_usd": 0.8015798880300001
   },
   {
    "red": "XRP",
@@ -543,8 +543,8 @@
     "ledger": 105935609
    },
    "tokens_contratos": {},
-   "valor_clp": 763.8515277,
-   "valor_usd": 0.7445544891060001
+   "valor_clp": 768.9615379200001,
+   "valor_usd": 0.7496354992680001
   },
   {
    "red": "XRP",
@@ -563,8 +563,8 @@
     "ledger": 106632327
    },
    "tokens_contratos": {},
-   "valor_clp": 444527954.66712,
-   "valor_usd": 433297.92790635355
+   "valor_clp": 447501755.607552,
+   "valor_usd": 436254.8520899808
   },
   {
    "red": "TRX",
@@ -616,8 +616,8 @@
    "congelada": {
     "USDT": false
    },
-   "valor_clp": 76765239.6013024,
-   "valor_usd": 74825.21791717061
+   "valor_clp": 76459498.51078792,
+   "valor_usd": 74538.07821823176
   },
   {
    "red": "LTC",
@@ -687,8 +687,8 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 23681497.974172,
-   "valor_usd": 23083.598767893403
+   "valor_clp": 23659223.29785966,
+   "valor_usd": 23066.0134971205
   },
   {
    "red": "ETH",
@@ -715,9 +715,9 @@
     "USDT": false,
     "USDC": false
    },
-   "congelada_fecha": "2026-12-29 18:45 UTC",
-   "valor_clp": 63456450.05459522,
-   "valor_usd": 61853.07146529619
+   "congelada_fecha": "2026-12-30 00:34 UTC",
+   "valor_clp": 63522801.06251289,
+   "valor_usd": 61926.059737409494
   },
   {
    "red": "BSC",
@@ -747,8 +747,8 @@
    "cursor": {},
    "tokens_contratos": {},
    "inventario": null,
-   "valor_clp": 32016371.564495824,
-   "valor_usd": 31207.268157533064
+   "valor_clp": 32210695.52356928,
+   "valor_usd": 31401.106667753495
   },
   {
    "red": "POLYGON",
@@ -773,9 +773,9 @@
    "congelada": {
     "USDC": false
    },
-   "congelada_fecha": "2026-12-29 18:45 UTC",
-   "valor_clp": 17587849.590941094,
-   "valor_usd": 17143.566913506897
+   "congelada_fecha": "2026-12-30 00:34 UTC",
+   "valor_clp": 17634599.227538697,
+   "valor_usd": 17190.719295663243
   },
   {
    "red": "BTC",
@@ -918,6 +918,11 @@
     ]
    },
    "tokens_contratos": {},
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://mempool.space/api/address/1JutohRSfc4CFCcgYJx3uaWkdX: corrida cortada a los 15 min (LIMITE_MINUTOS)",
    "valor_clp": 0,
    "valor_usd": 0
   },
@@ -990,6 +995,11 @@
     ]
    },
    "tokens_contratos": {},
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://mempool.space/api/address/1CEFCEuaJE5MkemTPd3GHMRe33: corrida cortada a los 15 min (LIMITE_MINUTOS)",
    "valor_clp": 0,
    "valor_usd": 0
   },
@@ -1063,6 +1073,11 @@
     ]
    },
    "tokens_contratos": {},
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://mempool.space/api/address/bc1qladn42vvj9f3x50kje7xkc: corrida cortada a los 15 min (LIMITE_MINUTOS)",
    "valor_clp": 0,
    "valor_usd": 0
   },
@@ -1136,6 +1151,11 @@
     ]
    },
    "tokens_contratos": {},
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://mempool.space/api/address/bc1qsxrmcvdmgu4uhz3439r8st: corrida cortada a los 15 min (LIMITE_MINUTOS)",
    "valor_clp": 0,
    "valor_usd": 0
   },
@@ -1208,6 +1228,11 @@
     ]
    },
    "tokens_contratos": {},
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://mempool.space/api/address/1BF8Hqc9iCQb43crh9oB2rkU3o: corrida cortada a los 15 min (LIMITE_MINUTOS)",
    "valor_clp": 0,
    "valor_usd": 0
   },
@@ -1242,6 +1267,11 @@
     ]
    },
    "tokens_contratos": {},
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://mempool.space/api/address/1Hdhd4SL89KBg9BYSeVerFwxJE: corrida cortada a los 15 min (LIMITE_MINUTOS)",
    "valor_clp": 0,
    "valor_usd": 0
   },
@@ -1281,6 +1311,11 @@
     ]
    },
    "tokens_contratos": {},
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://mempool.space/api/address/1NgcTW3R25JtteaHaP23kHH6e2: corrida cortada a los 15 min (LIMITE_MINUTOS)",
    "valor_clp": 0,
    "valor_usd": 0
   },
@@ -1302,8 +1337,13 @@
     "ledger": 106836676
    },
    "tokens_contratos": {},
-   "valor_clp": 135257474.64317727,
-   "valor_usd": 131840.490303072
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://api.xrpscan.com/api/v1/account/rwGM7ed8BVNydDcdndQGL: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+   "valor_clp": 136162319.4365616,
+   "valor_usd": 132740.1999694489
   },
   {
    "red": "XRP",
@@ -1324,8 +1364,13 @@
     "ledger": 106630929
    },
    "tokens_contratos": {},
-   "valor_clp": 14827334.35066545,
-   "valor_usd": 14452.754170047801
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://api.xrpscan.com/api/v1/account/r9UUL7FMfQ6GHfg7qwKHA: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+   "valor_clp": 14926526.17960032,
+   "valor_usd": 14551.383070794978
   },
   {
    "red": "XRP",
@@ -1345,8 +1390,13 @@
     "ledger": 106555885
    },
    "tokens_contratos": {},
-   "valor_clp": 95332440.76008716,
-   "valor_usd": 92924.07510014424
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://api.xrpscan.com/api/v1/account/r3yQZuLi13fDZmhPaQFfH: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+   "valor_clp": 95970195.25676064,
+   "valor_usd": 93558.21024644522
   },
   {
    "red": "ETH",
@@ -1369,14 +1419,16 @@
    "ultima": "959 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:01 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:46 UTC",
-   "valor_clp": 156986.54670021302,
-   "valor_usd": 153.020240468299
+   "permisos": null,
+   "inventario": "2026-12-19 22:01 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 157779.14667706902,
+   "valor_usd": 153.81424047743403
   },
   {
    "red": "BSC",
@@ -1406,9 +1458,13 @@
    "ultima": "1267 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
    "inventario": null,
-   "valor_clp": 145119358.8819538,
-   "valor_usd": 141446.52435810782
+   "error": "RPC BSC: sin respuesta para eth_getBalance",
+   "valor_clp": 146305058.41282126,
+   "valor_usd": 142627.14729151077
   },
   {
    "red": "ETH",
@@ -1431,14 +1487,16 @@
    "ultima": "74 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:01 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:46 UTC",
-   "valor_clp": 58863131.82505911,
-   "valor_usd": 57375.878295644434
+   "permisos": null,
+   "inventario": "2026-12-19 22:01 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 58858597.69999446,
+   "valor_usd": 57379.55350199252
   },
   {
    "red": "ETH",
@@ -1462,12 +1520,14 @@
    "ultima": "1 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:01 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:46 UTC",
+   "permisos": null,
+   "inventario": "2026-12-19 22:01 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
    "valor_clp": 0.0,
    "valor_usd": 0.0
   },
@@ -1492,14 +1552,16 @@
    "ultima": "51 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:01 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:46 UTC",
-   "valor_clp": 24432.304688972374,
-   "valor_usd": 23.815016109727743
+   "permisos": null,
+   "inventario": "2026-12-19 22:01 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 24555.659686806448,
+   "valor_usd": 23.938588994259987
   },
   {
    "red": "ETH",
@@ -1523,14 +1585,16 @@
    "ultima": "34 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:01 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:46 UTC",
-   "valor_clp": 138023.63685044725,
-   "valor_usd": 134.5364335079227
+   "permisos": null,
+   "inventario": "2026-12-19 22:01 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 138720.49137148116,
+   "valor_usd": 135.23451905958223
   },
   {
    "red": "ETH",
@@ -1551,14 +1615,16 @@
    "ultima": "1 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:01 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:46 UTC",
-   "valor_clp": 232911509.27710876,
-   "valor_usd": 227026.89612031597
+   "permisos": null,
+   "inventario": "2026-12-19 22:01 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 233875768.33850032,
+   "valor_usd": 227998.62327897327
   },
   {
    "red": "ETH",
@@ -1579,14 +1645,16 @@
    "ultima": "0 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:01 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:46 UTC",
-   "valor_clp": 159495540.64571834,
-   "valor_usd": 155465.8440233818
+   "permisos": null,
+   "inventario": "2026-12-19 22:01 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 160300809.42086494,
+   "valor_usd": 156272.53517587535
   },
   {
    "red": "ETH",
@@ -1607,14 +1675,16 @@
    "ultima": "215 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:01 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:46 UTC",
-   "valor_clp": 26203015.39293248,
-   "valor_usd": 25540.989343822104
+   "permisos": null,
+   "inventario": "2026-12-19 22:01 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 26335310.425621036,
+   "valor_usd": 25673.51805473857
   },
   {
    "red": "ETH",
@@ -1637,14 +1707,16 @@
    "ultima": "373 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:01 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:46 UTC",
-   "valor_clp": 3.7676711999999995e-11,
-   "valor_usd": 3.67248e-14
+   "permisos": null,
+   "inventario": "2026-12-19 22:01 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 3.7866935999999996e-11,
+   "valor_usd": 3.691536e-14
   },
   {
    "red": "ETH",
@@ -1667,14 +1739,16 @@
    "ultima": "241 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:02 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:46 UTC",
-   "valor_clp": 11495250.77014,
-   "valor_usd": 11204.8203314
+   "permisos": null,
+   "inventario": "2026-12-19 22:02 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 11553185.56442,
+   "valor_usd": 11262.860081600002
   },
   {
    "red": "ETH",
@@ -1695,14 +1769,16 @@
    "ultima": "296 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-20 00:48 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:46 UTC",
-   "valor_clp": 24321.577719897177,
-   "valor_usd": 23.707086686536766
+   "permisos": null,
+   "inventario": "2026-12-20 00:48 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 24444.373674071463,
+   "valor_usd": 23.830099539948804
   },
   {
    "red": "ETH",
@@ -1723,14 +1799,16 @@
    "ultima": "54 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:02 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:46 UTC",
-   "valor_clp": 13971.221149697933,
-   "valor_usd": 13.618234576793999
+   "permisos": null,
+   "inventario": "2026-12-19 22:02 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 14041.70988838547,
+   "valor_usd": 13.6888491797297
   },
   {
    "red": "ETH",
@@ -1751,14 +1829,16 @@
    "ultima": "709 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-18 18:49 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:46 UTC",
-   "valor_clp": 9632.164295428232,
-   "valor_usd": 9.388813501777562
+   "permisos": null,
+   "inventario": "2026-12-18 18:49 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 9670.51155567736,
+   "valor_usd": 9.427490482911914
   },
   {
    "red": "ETH",
@@ -1779,19 +1859,16 @@
    "ultima": "963 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:02 UTC",
-   "tokens_sin_precio": [
-    "USDT",
-    "UСDT",
-    "ꓴ឵ՏᎠ឵Ⲧ"
-   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:47 UTC",
-   "valor_clp": 315439358.1121352,
-   "valor_usd": 307469.38346669596
+   "permisos": null,
+   "inventario": "2026-12-19 22:02 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 315421463.21869606,
+   "valor_usd": 307495.301858919
   },
   {
    "red": "ETH",
@@ -1812,14 +1889,16 @@
    "ultima": "1728 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:02 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:47 UTC",
-   "valor_clp": 272.87203796556645,
-   "valor_usd": 0.26597785443373706
+   "permisos": null,
+   "inventario": "2026-12-19 22:02 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 274.24972746644335,
+   "valor_usd": 0.26735797740080275
   },
   {
    "red": "ETH",
@@ -1840,19 +1919,16 @@
    "ultima": "981 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:02 UTC",
-   "tokens_sin_precio": [
-    "USDT",
-    "UಽDT",
-    "ꓴ឵ՏᎠ឵Ⲧ"
-   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:47 UTC",
-   "valor_clp": 37426643.13263002,
-   "valor_usd": 36481.094795904195
+   "permisos": null,
+   "inventario": "2026-12-19 22:02 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 37425636.031500466,
+   "valor_usd": 36485.1139507648
   },
   {
    "red": "ETH",
@@ -1873,14 +1949,16 @@
    "ultima": "118 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:02 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:47 UTC",
-   "valor_clp": 4291.689492099561,
-   "valor_usd": 4.183258832781738
+   "permisos": null,
+   "inventario": "2026-12-19 22:02 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 4313.355536388712,
+   "valor_usd": 4.204963201389585
   },
   {
    "red": "ETH",
@@ -1901,14 +1979,16 @@
    "ultima": "3 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:02 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:47 UTC",
-   "valor_clp": 1.5089864082313096,
-   "valor_usd": 0.0014708613648712976
+   "permisos": null,
+   "inventario": "2026-12-19 22:02 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 1.5160794638365702,
+   "valor_usd": 0.0014779812633454045
   },
   {
    "red": "ETH",
@@ -1929,14 +2009,16 @@
    "ultima": "7 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:02 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:47 UTC",
-   "valor_clp": 708.759255743772,
-   "valor_usd": 0.6908522665476706
+   "permisos": null,
+   "inventario": "2026-12-19 22:02 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 712.333206148938,
+   "valor_usd": 0.6944326514296184
   },
   {
    "red": "ETH",
@@ -1957,14 +2039,16 @@
    "ultima": "20 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:02 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:47 UTC",
-   "valor_clp": 718.2606138046634,
-   "valor_usd": 0.7001135712121987
+   "permisos": null,
+   "inventario": "2026-12-19 22:02 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 721.8870026201306,
+   "valor_usd": 0.7037463654583266
   },
   {
    "red": "ETH",
@@ -1985,14 +2069,16 @@
    "ultima": "39 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:03 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:47 UTC",
-   "valor_clp": 300.15978597017846,
-   "valor_usd": 0.2925762062013251
+   "permisos": null,
+   "inventario": "2026-12-19 22:03 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 301.631134770559,
+   "valor_usd": 0.294051277660109
   },
   {
    "red": "BTC",
@@ -2035,8 +2121,13 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 246018.56086675,
-   "valor_usd": 239.804481
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://mempool.space/api/address/1Q9dnvpAWU9yJpxMpmmnXBL3yd: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+   "valor_clp": 247273.69619575,
+   "valor_usd": 241.0587935
   },
   {
    "red": "POLYGON",
@@ -2058,13 +2149,15 @@
    "ultima": "86 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": null,
    "congelada": {
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:47 UTC",
-   "valor_clp": 8347326.773313427,
-   "valor_usd": 8136.481186594483
+   "permisos": null,
+   "inventario": null,
+   "error": "RPC POLYGON: sin respuesta para eth_getBalance",
+   "valor_clp": 8373387.468306063,
+   "valor_usd": 8162.555867356905
   },
   {
    "red": "TRX",
@@ -2087,22 +2180,15 @@
     "ts": 1794973199345
    },
    "tokens_contratos": {},
-   "tokens_sin_precio": [
-    "NFT",
-    "SUNDOG",
-    "Tg ip292",
-    "DCT",
-    "STAR",
-    "Authorize at Synthetix.to",
-    "PNBVC",
-    "Shou NengLiang"
-   ],
-   "permisos": "d807f26bd084",
    "congelada": {
     "USDT": false
    },
-   "valor_clp": 777493.2475412516,
-   "valor_usd": 757.8440653315918
+   "congelada_fecha": null,
+   "permisos": "d807f26bd084",
+   "inventario": null,
+   "error": "https://apilist.tronscanapi.com/api/account?address=TXGUZkEW: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+   "valor_clp": 774747.495421928,
+   "valor_usd": 755.2781088818238
   },
   {
    "red": "XLM",
@@ -2122,8 +2208,13 @@
     "pt": "283988988573237327"
    },
    "tokens_contratos": {},
-   "valor_clp": 32001255.720992517,
-   "valor_usd": 31193.79281091924
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://horizon.stellar.org/accounts/GBWCQ7VWUBXWYTHEM6PAOZ3: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+   "valor_clp": 32367115.021839876,
+   "valor_usd": 31553.649732612077
   },
   {
    "red": "XLM",
@@ -2143,8 +2234,13 @@
     "pt": "283989121716736075"
    },
    "tokens_contratos": {},
-   "valor_clp": 24595844.809241842,
-   "valor_usd": 23975.236899398074
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://horizon.stellar.org/accounts/GAUZ7WT6ZZNZYV7UQLJFPTF: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+   "valor_clp": 24877040.605560433,
+   "valor_usd": 24251.819327183315
   },
   {
    "red": "XLM",
@@ -2164,8 +2260,13 @@
     "pt": "283989349350494262"
    },
    "tokens_contratos": {},
-   "valor_clp": 18474641.350655686,
-   "valor_usd": 18008.485028615654
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://horizon.stellar.org/accounts/GBDJVW24XNJK2S3BIOCQLRA: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+   "valor_clp": 18685855.54258887,
+   "valor_usd": 18216.233987712436
   },
   {
    "red": "DASH",
@@ -2193,8 +2294,13 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 2278942.02915354,
-   "valor_usd": 2221.5181706873996
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://insight.dash.org/insight-api/addr/Xy8daRw18g3cUttqLk: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+   "valor_clp": 2300187.31727238,
+   "valor_usd": 2242.3016047167
   },
   {
    "red": "DASH",
@@ -2220,8 +2326,13 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 3058602.2889429,
-   "valor_usd": 2981.532866949
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://insight.dash.org/insight-api/addr/Xp3D5uyhz7oGpEBFwd: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+   "valor_clp": 3087115.9088763,
+   "valor_usd": 3009.4266255795
   },
   {
    "red": "DASH",
@@ -2252,8 +2363,13 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 20627323.97125882,
-   "valor_usd": 20107.5650142042
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://insight.dash.org/insight-api/addr/XkzYPmZvasvQetVzLc: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+   "valor_clp": 20819620.85081254,
+   "valor_usd": 20295.6815268111
   },
   {
    "red": "BCH",
@@ -2286,8 +2402,13 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 1813561.00900676,
-   "valor_usd": 1767.7671203074
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://api.haskoin.com/bch/address/bitcoincash:qpdxnepz9zhm: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+   "valor_clp": 1821487.6374883002,
+   "valor_usd": 1775.7036694754001
   },
   {
    "red": "BCH",
@@ -2309,8 +2430,13 @@
     ]
    },
    "tokens_contratos": {},
-   "valor_clp": 2507970.3558,
-   "valor_usd": 2444.642067
+   "congelada": null,
+   "congelada_fecha": null,
+   "permisos": null,
+   "inventario": null,
+   "error": "https://api.haskoin.com/bch/address/bitcoincash:qzaepcdg3hxh: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+   "valor_clp": 2518932.0765,
+   "valor_usd": 2455.6175070000004
   },
   {
    "red": "ETH",
@@ -2331,14 +2457,16 @@
    "ultima": "35 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:07 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:47 UTC",
-   "valor_clp": 438379709.6484039,
-   "valor_usd": 427304.6139734456
+   "permisos": null,
+   "inventario": "2026-12-19 22:07 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 438346574.87775576,
+   "valor_usd": 427330.6308610985
   },
   {
    "red": "ETH",
@@ -2359,14 +2487,16 @@
    "ultima": "139 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:07 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 0.3229479575414618,
-   "valor_usd": 0.000314788592781628
+   "permisos": null,
+   "inventario": "2026-12-19 22:07 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 0.3245784727593335,
+   "valor_usd": 0.00031642198804151964
   },
   {
    "red": "ETH",
@@ -2387,14 +2517,16 @@
    "ultima": "3 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:07 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 19460967.03293976,
-   "valor_usd": 18969.362494423964
+   "permisos": null,
+   "inventario": "2026-12-19 22:07 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 19458500.463637974,
+   "valor_usd": 18969.45745043932
   },
   {
    "red": "ETH",
@@ -2415,14 +2547,16 @@
    "ultima": "45 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:07 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 7925.236108751616,
-   "valor_usd": 7.725002942047633
+   "permisos": null,
+   "inventario": "2026-12-19 22:07 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 7965.249422905758,
+   "valor_usd": 7.765086933264374
   },
   {
    "red": "ETH",
@@ -2443,14 +2577,16 @@
    "ultima": "282 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-20 00:49 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 0.4504449526782897,
-   "valor_usd": 0.00043906434293203864
+   "permisos": null,
+   "inventario": "2026-12-20 00:49 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 0.45271918087204177,
+   "valor_usd": 0.0004413425881829081
   },
   {
    "red": "ETH",
@@ -2471,17 +2607,16 @@
    "ultima": "65 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:07 UTC",
-   "tokens_sin_precio": [
-    "TENEO"
-   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 2730.563784564465,
-   "valor_usd": 2.6615753751381774
+   "permisos": null,
+   "inventario": "2026-12-19 22:07 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 2744.349986644811,
+   "valor_usd": 2.675385928319851
   },
   {
    "red": "ETH",
@@ -2502,14 +2637,16 @@
    "ultima": "127 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:07 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 50124.54843544367,
-   "valor_usd": 48.85813824212038
+   "permisos": null,
+   "inventario": "2026-12-19 22:07 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 50375.91823433538,
+   "valor_usd": 49.10999838304595
   },
   {
    "red": "ETH",
@@ -2530,14 +2667,16 @@
    "ultima": "35 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-20 00:49 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 82387900.72762614,
-   "valor_usd": 80306.26332684403
+   "permisos": null,
+   "inventario": "2026-12-20 00:49 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 82381504.51646064,
+   "valor_usd": 80311.35859664812
   },
   {
    "red": "ETH",
@@ -2558,14 +2697,16 @@
    "ultima": "6 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:07 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 6180.10146692216,
-   "valor_usd": 6.023959584170269
+   "permisos": null,
+   "inventario": "2026-12-19 22:07 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 6211.30386116091,
+   "valor_usd": 6.0552170924033835
   },
   {
    "red": "ETH",
@@ -2586,14 +2727,16 @@
    "ultima": "29 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:07 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 5246.521826367062,
-   "valor_usd": 5.113967077832193
+   "permisos": null,
+   "inventario": "2026-12-19 22:07 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 5273.010718707213,
+   "valor_usd": 5.140502758526211
   },
   {
    "red": "ETH",
@@ -2614,14 +2757,16 @@
    "ultima": "5 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:07 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 78.49315,
-   "valor_usd": 0.07651000000000001
+   "permisos": null,
+   "inventario": "2026-12-19 22:07 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 78.88945000000001,
+   "valor_usd": 0.076907
   },
   {
    "red": "ETH",
@@ -2642,14 +2787,16 @@
    "ultima": "23 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:07 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 78.82594691404799,
-   "valor_usd": 0.0768343887128216
+   "permisos": null,
+   "inventario": "2026-12-19 22:07 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 79.22392715515231,
+   "valor_usd": 0.07723307192180069
   },
   {
    "red": "ETH",
@@ -2670,14 +2817,16 @@
    "ultima": "1239 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:08 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 2595.183178364923,
-   "valor_usd": 2.529615195424063
+   "permisos": null,
+   "inventario": "2026-12-19 22:08 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 2608.285864313774,
+   "valor_usd": 2.5427410251532927
   },
   {
    "red": "ETH",
@@ -2698,18 +2847,16 @@
    "ultima": "912 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:08 UTC",
-   "tokens_sin_precio": [
-    "USDT",
-    "ꓴ឵ՏᎠ឵Ⲧ"
-   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 224810553.07679644,
-   "valor_usd": 219130.62687473078
+   "permisos": null,
+   "inventario": "2026-12-19 22:08 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 224791158.49665022,
+   "valor_usd": 219142.28309061253
   },
   {
    "red": "ETH",
@@ -2730,14 +2877,16 @@
    "ultima": "13 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:08 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 46509.66075873785,
-   "valor_usd": 45.334581679577354
+   "permisos": null,
+   "inventario": "2026-12-19 22:08 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 46742.92727590104,
+   "valor_usd": 45.56830253868951
   },
   {
    "red": "ETH",
@@ -2758,14 +2907,16 @@
    "ultima": "29 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:08 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 464.7606711539654,
-   "valor_usd": 0.4530183859732684
+   "permisos": null,
+   "inventario": "2026-12-19 22:08 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 467.07860950563423,
+   "valor_usd": 0.45534116070220815
   },
   {
    "red": "ETH",
@@ -2786,14 +2937,16 @@
    "ultima": "215 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-20 00:49 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:48 UTC",
-   "valor_clp": 9588.052538664871,
-   "valor_usd": 9.345807879200278
+   "permisos": null,
+   "inventario": "2026-12-20 00:49 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 9636.461160577393,
+   "valor_usd": 9.394302007131824
   },
   {
    "red": "ETH",
@@ -2814,14 +2967,16 @@
    "ultima": "12 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:08 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
-   "valor_clp": 471.2819084292985,
-   "valor_usd": 0.45937487237943225
+   "permisos": null,
+   "inventario": "2026-12-19 22:08 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 473.63078438050474,
+   "valor_usd": 0.46172867562268965
   },
   {
    "red": "ETH",
@@ -2842,14 +2997,16 @@
    "ultima": "17 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:08 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
-   "valor_clp": 7315.938848805517,
-   "valor_usd": 7.131099735493132
+   "permisos": null,
+   "inventario": "2026-12-19 22:08 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 7352.863173506429,
+   "valor_usd": 7.16808962618488
   },
   {
    "red": "ETH",
@@ -2870,14 +3027,16 @@
    "ultima": "1 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:08 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
-   "valor_clp": 178174.4752189445,
-   "valor_usd": 173.673188825829
+   "permisos": null,
+   "inventario": "2026-12-19 22:08 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 178155.7115861635,
+   "valor_usd": 173.678494059799
   },
   {
    "red": "ETH",
@@ -2898,14 +3057,16 @@
    "ultima": "18 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:08 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
-   "valor_clp": 15.639466427989875,
-   "valor_usd": 0.0152443312111376
+   "permisos": null,
+   "inventario": "2026-12-19 22:08 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 15.71842772009514,
+   "valor_usd": 0.015323431975623572
   },
   {
    "red": "ETH",
@@ -2926,14 +3087,16 @@
    "ultima": "4 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:08 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
-   "valor_clp": 27.971495975923343,
-   "valor_usd": 0.027264788801543764
+   "permisos": null,
+   "inventario": "2026-12-19 22:08 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 28.112719813357035,
+   "valor_usd": 0.027406262088097325
   },
   {
    "red": "ETH",
@@ -2954,12 +3117,14 @@
    "ultima": "2 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:08 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
+   "permisos": null,
+   "inventario": "2026-12-19 22:08 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
    "valor_clp": 0.0,
    "valor_usd": 0.0
   },
@@ -2982,14 +3147,16 @@
    "ultima": "210 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:08 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
-   "valor_clp": 3103.3209808528895,
-   "valor_usd": 3.024914763199777
+   "permisos": null,
+   "inventario": "2026-12-19 22:08 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 3118.989177437076,
+   "valor_usd": 3.040610635124889
   },
   {
    "red": "ETH",
@@ -3010,14 +3177,16 @@
    "ultima": "18 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:09 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
-   "valor_clp": 812.0262909463487,
-   "valor_usd": 0.7915102284437437
+   "permisos": null,
+   "inventario": "2026-12-19 22:09 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 816.0988682449741,
+   "valor_usd": 0.7955907406218143
   },
   {
    "red": "ETH",
@@ -3038,14 +3207,16 @@
    "ultima": "44 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:09 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
-   "valor_clp": 5780815.291333064,
-   "valor_usd": 5634.755854648372
+   "permisos": null,
+   "inventario": "2026-12-19 22:09 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 5782209.873755804,
+   "valor_usd": 5636.909794608491
   },
   {
    "red": "ETH",
@@ -3066,14 +3237,16 @@
    "ultima": "12 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:09 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
-   "valor_clp": 4931.5274138218465,
-   "valor_usd": 4.806931081479469
+   "permisos": null,
+   "inventario": "2026-12-19 22:09 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 4956.425111501075,
+   "valor_usd": 4.831872779683433
   },
   {
    "red": "ETH",
@@ -3094,14 +3267,16 @@
    "ultima": "31 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:09 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
-   "valor_clp": 41491.50231568032,
-   "valor_usd": 40.44316557510306
+   "permisos": null,
+   "inventario": "2026-12-19 22:09 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 41488.26451085922,
+   "valor_usd": 40.44571543611153
   },
   {
    "red": "ETH",
@@ -3122,19 +3297,16 @@
    "ultima": "13 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:09 UTC",
-   "tokens_sin_precio": [
-    "USDT",
-    "UಽDT",
-    "ꓴᎠ឵SⲦ"
-   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
-   "valor_clp": 803074.7184703393,
-   "valor_usd": 782.784825301744
+   "permisos": null,
+   "inventario": "2026-12-19 22:09 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 807129.3188082089,
+   "valor_usd": 786.8465874917955
   },
   {
    "red": "ETH",
@@ -3155,12 +3327,14 @@
    "ultima": "1 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:09 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
+   "permisos": null,
+   "inventario": "2026-12-19 22:09 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
    "valor_clp": 0.0,
    "valor_usd": 0.0
   },
@@ -3183,18 +3357,16 @@
    "ultima": "1312 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 22:09 UTC",
-   "tokens_sin_precio": [
-    "UСDT",
-    "UಽDT"
-   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
-   "valor_clp": 80731619.47892462,
-   "valor_usd": 78692.05966800379
+   "permisos": null,
+   "inventario": "2026-12-19 22:09 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 80730942.92510164,
+   "valor_usd": 78702.1054831636
   },
   {
    "red": "ETH",
@@ -3215,14 +3387,16 @@
    "ultima": "49 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 07:48 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:49 UTC",
-   "valor_clp": 323980.544349692,
-   "valor_usd": 315.79475982201285
+   "permisos": null,
+   "inventario": "2026-12-19 07:48 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 323980.28599531983,
+   "valor_usd": 315.8390563347047
   },
   {
    "red": "ETH",
@@ -3243,14 +3417,16 @@
    "ultima": "1 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 07:48 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:50 UTC",
-   "valor_clp": 291.7617884076072,
-   "valor_usd": 0.28439035038173427
+   "permisos": null,
+   "inventario": "2026-12-19 07:48 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 293.23484939122085,
+   "valor_usd": 0.2858660132898711
   },
   {
    "red": "ETH",
@@ -3271,14 +3447,16 @@
    "ultima": "181 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 07:48 UTC",
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:50 UTC",
-   "valor_clp": 3386296.3258033795,
-   "valor_usd": 3300.738067989586
+   "permisos": null,
+   "inventario": "2026-12-19 07:48 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 3386157.6066887714,
+   "valor_usd": 3301.0669562827993
   },
   {
    "red": "ETH",
@@ -3299,18 +3477,16 @@
    "ultima": "18 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 07:48 UTC",
-   "tokens_sin_precio": [
-    "UಽDT",
-    "ꓴᎠ឵SⲦ"
-   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:50 UTC",
-   "valor_clp": 410487.4150275567,
-   "valor_usd": 400.1159971314831
+   "permisos": null,
+   "inventario": "2026-12-19 07:48 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 410851.7187336746,
+   "valor_usd": 400.52746592274445
   },
   {
    "red": "ETH",
@@ -3331,20 +3507,16 @@
    "ultima": "14 tx enviadas (nonce)",
    "cursor": {},
    "tokens_contratos": {},
-   "inventario": "2026-12-19 02:02 UTC",
-   "tokens_sin_precio": [
-    "USDT",
-    "UಽDT",
-    "U⁯S⁯DΤ",
-    "ꓴᎠ឵SⲦ"
-   ],
    "congelada": {
     "USDT": false,
     "USDC": false
    },
    "congelada_fecha": "2026-12-29 18:50 UTC",
-   "valor_clp": 28960214.51609859,
-   "valor_usd": 28228.632557676465
+   "permisos": null,
+   "inventario": "2026-12-19 02:02 UTC",
+   "error": "RPC ETH: sin respuesta para eth_getBalance",
+   "valor_clp": 28957361.438803952,
+   "valor_usd": 28229.59924599696
   }
  ],
  "eventos": [
@@ -9174,26 +9346,105 @@
   }
  ],
  "errores": [
-  "BSC: bloques 141762294-141825984 no revisados (el monitor estuvo detenido)"
+  "BTC 1JutohRSfc4C: https://mempool.space/api/address/1JutohRSfc4CFCcgYJx3uaWkdX: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "BTC 1CEFCEuaJE5M: https://mempool.space/api/address/1CEFCEuaJE5MkemTPd3GHMRe33: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "BTC bc1qladn42vv: https://mempool.space/api/address/bc1qladn42vvj9f3x50kje7xkc: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "BTC bc1qsxrmcvdm: https://mempool.space/api/address/bc1qsxrmcvdmgu4uhz3439r8st: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "BTC 1BF8Hqc9iCQb: https://mempool.space/api/address/1BF8Hqc9iCQb43crh9oB2rkU3o: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "BTC 1Hdhd4SL89KB: https://mempool.space/api/address/1Hdhd4SL89KBg9BYSeVerFwxJE: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "BTC 1NgcTW3R25Jt: https://mempool.space/api/address/1NgcTW3R25JtteaHaP23kHH6e2: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "XRP rwGM7ed8BVNy: https://api.xrpscan.com/api/v1/account/rwGM7ed8BVNydDcdndQGL: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "XRP r9UUL7FMfQ6G: https://api.xrpscan.com/api/v1/account/r9UUL7FMfQ6GHfg7qwKHA: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "XRP r3yQZuLi13fD: https://api.xrpscan.com/api/v1/account/r3yQZuLi13fDZmhPaQFfH: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "ETH 0x0c827a9651: RPC ETH: sin respuesta para eth_getBalance",
+  "BSC 0x0c827a9651: RPC BSC: sin respuesta para eth_getBalance",
+  "ETH 0x551189f853: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xb72ae93668: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xafda8eba0a: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x1028ffd61b: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x3892c819bb: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x594cd3f2f4: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xc48485c211: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x5557e7ee0e: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x3f8f72ff8b: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xe93a2ab58f: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x398781cced: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x4def7506e7: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xad1618f3ca: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x003740c4d6: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xfd56ef367c: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x55903d69ad: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x628e3983e2: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x573f508103: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x5b50619eae: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xfc62e98c54: RPC ETH: sin respuesta para eth_getBalance",
+  "BTC 1Q9dnvpAWU9y: https://mempool.space/api/address/1Q9dnvpAWU9yJpxMpmmnXBL3yd: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "POLYGON 0x0c827a9651: RPC POLYGON: sin respuesta para eth_getBalance",
+  "TRX TXGUZkEWcUiK: https://apilist.tronscanapi.com/api/account?address=TXGUZkEW: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "XLM GBWCQ7VWUBXW: https://horizon.stellar.org/accounts/GBWCQ7VWUBXWYTHEM6PAOZ3: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "XLM GAUZ7WT6ZZNZ: https://horizon.stellar.org/accounts/GAUZ7WT6ZZNZYV7UQLJFPTF: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "XLM GBDJVW24XNJK: https://horizon.stellar.org/accounts/GBDJVW24XNJK2S3BIOCQLRA: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "DASH Xy8daRw18g3c: https://insight.dash.org/insight-api/addr/Xy8daRw18g3cUttqLk: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "DASH Xp3D5uyhz7oG: https://insight.dash.org/insight-api/addr/Xp3D5uyhz7oGpEBFwd: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "DASH XkzYPmZvasvQ: https://insight.dash.org/insight-api/addr/XkzYPmZvasvQetVzLc: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "BCH qpdxnepz9zhm: https://api.haskoin.com/bch/address/bitcoincash:qpdxnepz9zhm: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "BCH qzaepcdg3hxh: https://api.haskoin.com/bch/address/bitcoincash:qzaepcdg3hxh: corrida cortada a los 15 min (LIMITE_MINUTOS)",
+  "ETH 0xe8fec5e0c4: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x7f2bc70d77: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x1c7e3daf2d: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xa28bd32cfd: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x43d891ffb4: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x6f5b30ddb2: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xfd94c9d300: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x3e3fcceb65: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xeba17d9a59: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x7f9768636e: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xeb372845af: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xd3aa06e45b: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xca28d82980: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xd5133f2ff4: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x6b902f7c69: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xf3fc535094: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xd5c59aac84: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x60eafc4985: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x08553691e9: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x82cc89c875: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x2d459020bc: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xc21dfb947e: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xf15ba26eb6: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x220f4acff0: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xdadcdfad80: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x549a5ea859: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x3e287065bb: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xc55bf23c1f: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x3c720f6f7c: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x5e39a292ef: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xfe2415ea1c: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x0025201d34: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x9b25e67d6a: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0xf629e80bc2: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x2b3584fcd7: RPC ETH: sin respuesta para eth_getBalance",
+  "ETH 0x48b5c2e5a2: RPC ETH: sin respuesta para eth_getBalance",
+  "BSC: bloques 141826284-141871293 no revisados (el monitor estuvo detenido)"
  ],
  "cursores": {
   "ETH": {
-   "bloque": 26737834,
-   "fecha": "2026-12-29 18:43 UTC",
-   "logs": 59
+   "bloque": 26739525,
+   "fecha": "2026-12-30 00:24 UTC",
+   "logs": 106
   },
   "BSC": {
-   "bloque": 141826283,
-   "fecha": "2026-12-29 18:43 UTC",
+   "bloque": 141871442,
+   "fecha": "2026-12-30 00:24 UTC",
    "logs": 0,
    "hueco": [
-    141762294,
-    141825984
+    141826284,
+    141871293
    ]
   },
   "POLYGON": {
-   "bloque": 99909589,
-   "fecha": "2026-12-29 18:43 UTC",
+   "bloque": 99923182,
+   "fecha": "2026-12-30 00:24 UTC",
    "logs": 0
   }
  },
@@ -9202,33 +9453,33 @@
    "0x6b175474e89094c44da98b954eedeac495271d0f": {
     "simbolo": "DAI",
     "decimales": 18,
-    "precio_usd": 0.999976,
+    "precio_usd": 1.0,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:46 UTC",
+    "precio_fecha": "2026-12-30 00:41 UTC",
     "visto": "2026-09-15 18:55 UTC"
    },
    "0x68749665ff8d2d112fa859aa293f07a622782f38": {
     "simbolo": "XAUT",
     "decimales": 6,
-    "precio_usd": 3538.96,
+    "precio_usd": 3535.16,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:46 UTC",
+    "precio_fecha": "2026-12-30 00:41 UTC",
     "visto": "2026-09-15 18:55 UTC"
    },
    "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": {
     "simbolo": "USDC",
     "decimales": 6,
-    "precio_usd": 0.999741,
+    "precio_usd": 0.999746,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:50 UTC",
+    "precio_fecha": "2026-12-30 00:43 UTC",
     "visto": "2026-09-15 18:55 UTC"
    },
    "0xdac17f958d2ee523a2206206994597c13d831ec7": {
     "simbolo": "USDT",
     "decimales": 6,
-    "precio_usd": 0.999258,
+    "precio_usd": 0.999321,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:50 UTC",
+    "precio_fecha": "2026-12-30 00:43 UTC",
     "visto": "2026-09-15 18:55 UTC"
    },
    "0xc581b735a1688071a1746c968e0798d642ede491": {
@@ -29773,7 +30024,7 @@
     "visto": "2026-12-22 21:58 UTC",
     "precio_usd": null,
     "precio_fuente": "sin precio",
-    "precio_fecha": "2026-12-28 18:57 UTC"
+    "precio_fecha": "2026-12-30 00:41 UTC"
    },
    "0x8b38a0c4845f4fbdddd701f834e4d31660d6ff1f": {
     "simbolo": "UಽDT",
@@ -31374,6 +31625,70 @@
     "precio_usd": null,
     "precio_fuente": "sin precio",
     "precio_fecha": "2026-12-29 18:50 UTC"
+   },
+   "0x5229253f47604dba3adcc63e9a2f4bd6c1eec1aa": {
+    "simbolo": "0x522925",
+    "decimales": 18,
+    "visto": "2026-12-30 00:41 UTC",
+    "precio_usd": null,
+    "precio_fuente": "sin precio",
+    "precio_fecha": "2026-12-30 00:41 UTC"
+   },
+   "0x006320d735051acf117e78c59ed2a0ab2e94bf31": {
+    "simbolo": "0x006320",
+    "decimales": 18,
+    "visto": "2026-12-30 00:42 UTC",
+    "precio_usd": null,
+    "precio_fuente": "sin precio",
+    "precio_fecha": "2026-12-30 00:42 UTC"
+   },
+   "0xfa7caa1c3463de7f4930639fc0d8af23a02ca26e": {
+    "simbolo": "0xfa7caa",
+    "decimales": 18,
+    "visto": "2026-12-30 00:42 UTC",
+    "precio_usd": null,
+    "precio_fuente": "sin precio",
+    "precio_fecha": "2026-12-30 00:42 UTC"
+   },
+   "0x24b9ffd038c43edf8f3acbaa37a3f60db7c58f98": {
+    "simbolo": "0x24b9ff",
+    "decimales": 18,
+    "visto": "2026-12-30 00:42 UTC",
+    "precio_usd": null,
+    "precio_fuente": "sin precio",
+    "precio_fecha": "2026-12-30 00:42 UTC"
+   },
+   "0xffe30c8c8d9d1c9d0780cecf2fbd0f3e271a4fb4": {
+    "simbolo": "0xffe30c",
+    "decimales": 18,
+    "visto": "2026-12-30 00:42 UTC",
+    "precio_usd": null,
+    "precio_fuente": "sin precio",
+    "precio_fecha": "2026-12-30 00:42 UTC"
+   },
+   "0x351fea656ad2de9e0223225a3d0ff7d729046216": {
+    "simbolo": "0x351fea",
+    "decimales": 18,
+    "visto": "2026-12-30 00:42 UTC",
+    "precio_usd": null,
+    "precio_fuente": "sin precio",
+    "precio_fecha": "2026-12-30 00:42 UTC"
+   },
+   "0x8b0e516cf135bd63173b9878a1fb2712caf46426": {
+    "simbolo": "0x8b0e51",
+    "decimales": 18,
+    "visto": "2026-12-30 00:43 UTC",
+    "precio_usd": null,
+    "precio_fuente": "sin precio",
+    "precio_fecha": "2026-12-30 00:43 UTC"
+   },
+   "0x02417266820c6f00a9296b942e5e2fb314b167ff": {
+    "simbolo": "0x024172",
+    "decimales": 18,
+    "visto": "2026-12-30 00:43 UTC",
+    "precio_usd": null,
+    "precio_fuente": "sin precio",
+    "precio_fecha": "2026-12-30 00:43 UTC"
    }
   },
   "BSC": {
@@ -31381,89 +31696,89 @@
     "simbolo": "ETH",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 1530.2,
+    "precio_usd": 1538.14,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:46 UTC"
+    "precio_fecha": "2026-12-30 00:41 UTC"
    },
    "0x570a5d26f7765ecb712c0924e4de545b89fd43df": {
     "simbolo": "SOL",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 58.87,
+    "precio_usd": 59.37,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:46 UTC"
+    "precio_fecha": "2026-12-30 00:41 UTC"
    },
    "0x4338665cbb7b2485a8855a139b75d5e34ab0db94": {
     "simbolo": "LTC",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 39.38,
+    "precio_usd": 39.35,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:46 UTC"
+    "precio_fecha": "2026-12-30 00:41 UTC"
    },
    "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47": {
     "simbolo": "ADA",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.121603,
+    "precio_usd": 0.122933,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:46 UTC"
+    "precio_fecha": "2026-12-30 00:41 UTC"
    },
    "0x1af3f329e8be154074d8769d1ffa4ee058b1dbc3": {
     "simbolo": "DAI",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.999976,
+    "precio_usd": 1.0,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:46 UTC"
+    "precio_fecha": "2026-12-30 00:41 UTC"
    },
    "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d": {
     "simbolo": "USDC",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.999741,
+    "precio_usd": 0.999746,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:46 UTC"
+    "precio_fecha": "2026-12-30 00:41 UTC"
    },
    "0xce7de646e7208a4ef112cb6ed5038fa6cc6b12e3": {
     "simbolo": "TRX",
     "decimales": 6,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.28618,
+    "precio_usd": 0.285013,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:46 UTC"
+    "precio_fecha": "2026-12-30 00:41 UTC"
    },
    "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c": {
     "simbolo": "BTCB",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 47796,
+    "precio_usd": 48046,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:46 UTC"
+    "precio_fecha": "2026-12-30 00:41 UTC"
    },
    "0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe": {
     "simbolo": "XRP",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.744553,
+    "precio_usd": 0.749634,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:46 UTC"
+    "precio_fecha": "2026-12-30 00:41 UTC"
    },
    "0x55d398326f99059ff775485246999027b3197955": {
     "simbolo": "USDT",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.999258,
+    "precio_usd": 0.999321,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:46 UTC"
+    "precio_fecha": "2026-12-30 00:41 UTC"
    },
    "0x7083609fce4d1d8dc0c979aab8c869ea2c873402": {
     "simbolo": "DOT",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.515072,
+    "precio_usd": 0.519077,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:46 UTC"
+    "precio_fecha": "2026-12-30 00:41 UTC"
    },
    "0x4af9b7e850441240e41bab65af30a117e6777777": {
     "simbolo": "索拉拉",
@@ -31486,35 +31801,35 @@
    "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359": {
     "simbolo": "USDC",
     "decimales": 6,
-    "precio_usd": 0.999741,
+    "precio_usd": 0.999746,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:47 UTC",
+    "precio_fecha": "2026-12-30 00:42 UTC",
     "visto": "2026-09-15 18:55 UTC"
    },
    "0x8f3cf7ad23cd3cadbd9735aff958023239c6a063": {
     "simbolo": "DAI",
     "decimales": 18,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.999976,
+    "precio_usd": 1.0,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:47 UTC"
+    "precio_fecha": "2026-12-30 00:42 UTC"
    },
    "0x2791bca1f2de4661ed88a30c99a7a9449aa84174": {
     "simbolo": "USDC",
     "decimales": 6,
     "visto": "2026-09-15 18:55 UTC",
-    "precio_usd": 0.999741,
+    "precio_usd": 0.999746,
     "precio_fuente": "coingecko",
-    "precio_fecha": "2026-12-29 18:47 UTC"
+    "precio_fecha": "2026-12-30 00:42 UTC"
    }
   }
  },
  "descubiertas": 200,
  "descubiertas_seguidas": 36,
- "total_clp": 3146952628.730119,
- "total_usd": 3067450.6005193903,
+ "total_clp": 3161643231.1093755,
+ "total_usd": 3082183.0165304947,
  "resumen_discord": {
-  "fecha": "2026-12-28",
-  "hasta": "2026-12-29 02:18 UTC"
+  "fecha": "2026-12-29",
+  "hasta": "2026-12-30 00:24 UTC"
  }
 }
