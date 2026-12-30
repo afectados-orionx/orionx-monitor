@@ -1,37 +1,7 @@
 {
  "_nota": "Direcciones propuestas por el monitor a partir de movimientos reales: destinos de salidas y, en BTC/LTC, entradas gastadas junto a una vigilada (misma billetera) o posibles vueltos. NO están validadas: una persona debe confirmar la liga y, si corresponde, pasarlas a direcciones.json. 'seguir': true hace que el monitor consulte su saldo en cada corrida y avise de sus movimientos; se activa sola cuando el destino recibe US$ 10,000 o más de una dirección del caso, no tiene etiqueta pública de exchange y está a 2 saltos o menos ('salto': 1 = destino directo de una dirección de la lista). Vigilar no es afirmar: para publicarla como dirección del caso hay que validar la liga a mano.",
- "actualizado": "2026-12-30 00:24 UTC",
+ "actualizado": "2026-12-30 07:49 UTC",
  "direcciones": [
-  {
-   "red": "ETH",
-   "direccion": "0xaaba4391aec6a490fea3f4e38763fcdcb79cb97a",
-   "origen": "0xfe2415ea1c2fb0aee85e355ef82618ba99125847",
-   "motivo": "destino de una salida",
-   "hash": "0xa2dd9bc6dda67f5aa4d37cea5c439825aca53921b5df1c4b1640ee21bc1a6a18",
-   "desde": "2026-12-10 09:27 UTC",
-   "ultima": "2026-12-10 09:27 UTC",
-   "veces": 1,
-   "salto": 3,
-   "valor_usd_max": 1711.47,
-   "misma_billetera": false,
-   "seguir": false,
-   "explorer": "https://etherscan.io/address/0xaaba4391aec6a490fea3f4e38763fcdcb79cb97a"
-  },
-  {
-   "red": "ETH",
-   "direccion": "0x70d23412cececc6d2765714ce90452fc9d58228a",
-   "origen": "0xfe2415ea1c2fb0aee85e355ef82618ba99125847",
-   "motivo": "destino de una salida",
-   "hash": "0xa4dbaa81d838976e44afcfe299bf0c0e995a0d74788725261e5d7e683f1154c5",
-   "desde": "2026-12-10 09:27 UTC",
-   "ultima": "2026-12-10 09:27 UTC",
-   "veces": 2,
-   "salto": 3,
-   "valor_usd_max": 3469.85,
-   "misma_billetera": false,
-   "seguir": false,
-   "explorer": "https://etherscan.io/address/0x70d23412cececc6d2765714ce90452fc9d58228a"
-  },
   {
    "red": "ETH",
    "direccion": "0x251e1148259e4ce32ea3622e3fe5917db1210e39",
@@ -2192,6 +2162,36 @@
    "misma_billetera": false,
    "seguir": false,
    "explorer": "https://etherscan.io/address/0x44e8feca474f26381cda40c868daf6ab50aaa58c"
+  },
+  {
+   "red": "ETH",
+   "direccion": "0x89a1729ac08fe13aad44c6dd179aa3b05f68dfe1",
+   "origen": "0x549a5ea8599480d82ecd0cf09c109957096a0af7",
+   "motivo": "destino de una salida",
+   "hash": "0xca24371b0f8e8bf174a907123cd518857cc0bff4455a48e9dab3d9a7265023b2",
+   "desde": "2026-12-30 07:53 UTC",
+   "ultima": "2026-12-30 07:53 UTC",
+   "veces": 1,
+   "salto": 3,
+   "valor_usd_max": 1448.84,
+   "misma_billetera": false,
+   "seguir": false,
+   "explorer": "https://etherscan.io/address/0x89a1729ac08fe13aad44c6dd179aa3b05f68dfe1"
+  },
+  {
+   "red": "ETH",
+   "direccion": "0x0c89a9cfa183fc8e5e19ccdf29fd473f0d019731",
+   "origen": "0x549a5ea8599480d82ecd0cf09c109957096a0af7",
+   "motivo": "destino de una salida",
+   "hash": "0xa708199bff09ed42d2cd6f13a7de07ca1701d27a0a6abe725ff9d1d8f56609c6",
+   "desde": "2026-12-30 07:53 UTC",
+   "ultima": "2026-12-30 07:53 UTC",
+   "veces": 1,
+   "salto": 3,
+   "valor_usd_max": 2497.99,
+   "misma_billetera": false,
+   "seguir": false,
+   "explorer": "https://etherscan.io/address/0x0c89a9cfa183fc8e5e19ccdf29fd473f0d019731"
   },
   {
    "red": "ETH",
