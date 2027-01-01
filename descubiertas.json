@@ -1,22 +1,7 @@
 {
  "_nota": "Direcciones propuestas por el monitor a partir de movimientos reales: destinos de salidas y, en BTC/LTC, entradas gastadas junto a una vigilada (misma billetera) o posibles vueltos. NO están validadas: una persona debe confirmar la liga y, si corresponde, pasarlas a direcciones.json. 'seguir': true hace que el monitor consulte su saldo en cada corrida y avise de sus movimientos; se activa sola cuando el destino recibe US$ 10,000 o más de una dirección del caso, no tiene etiqueta pública de exchange y está a 2 saltos o menos ('salto': 1 = destino directo de una dirección de la lista). Vigilar no es afirmar: para publicarla como dirección del caso hay que validar la liga a mano.",
- "actualizado": "2027-01-01 00:17 UTC",
+ "actualizado": "2027-01-01 08:03 UTC",
  "direcciones": [
-  {
-   "red": "ETH",
-   "direccion": "0xe04b32cda8ebc0df03ff670e5dc24cd3a1564c18",
-   "origen": "0xfe2415ea1c2fb0aee85e355ef82618ba99125847",
-   "motivo": "destino de una salida",
-   "hash": "0x603d4b1102584eb946c93cf30e5898edcdf803dc36bd6df2062e54165983eaec",
-   "desde": "2026-12-10 09:27 UTC",
-   "ultima": "2026-12-10 09:27 UTC",
-   "veces": 1,
-   "salto": 3,
-   "valor_usd_max": 1463.57,
-   "misma_billetera": false,
-   "seguir": false,
-   "explorer": "https://etherscan.io/address/0xe04b32cda8ebc0df03ff670e5dc24cd3a1564c18"
-  },
   {
    "red": "ETH",
    "direccion": "0x412ca0b7eabab4729bd27b69568cf4266f9147d2",
@@ -1600,10 +1585,10 @@
    "motivo": "destino de una salida",
    "hash": "0xd1b154eb470c238249c0b46b5f03d9d8bbac52774679b66a702c4d25593c091a",
    "desde": "2026-12-22 21:57 UTC",
-   "ultima": "2026-12-31 18:42 UTC",
-   "veces": 10,
+   "ultima": "2027-01-01 08:07 UTC",
+   "veces": 12,
    "salto": 3,
-   "valor_usd_max": 184337.5,
+   "valor_usd_max": 309903.59,
    "misma_billetera": false,
    "seguir": false,
    "explorer": "https://etherscan.io/address/0x00faf78b8089f14e7404b10d94495013db13c31e"
@@ -2192,6 +2177,21 @@
    "misma_billetera": false,
    "seguir": false,
    "explorer": "https://etherscan.io/address/0xbfde21798708a58974532f2c8bcafd47b9b793b8"
+  },
+  {
+   "red": "ETH",
+   "direccion": "0x099c6818d5ef5e8992e366ffd19e15d1d98427f4",
+   "origen": "0xc55bf23c1f66ebefc287e100bae71b8eae46012d",
+   "motivo": "destino de una salida",
+   "hash": "0x246c224020f0c3f9b3fd5db20f905298f7ebf3106d76e3326edd2b90d3240f3c",
+   "desde": "2027-01-01 08:09 UTC",
+   "ultima": "2027-01-01 08:09 UTC",
+   "veces": 1,
+   "salto": 3,
+   "valor_usd_max": 50.91,
+   "misma_billetera": false,
+   "seguir": false,
+   "explorer": "https://etherscan.io/address/0x099c6818d5ef5e8992e366ffd19e15d1d98427f4"
   },
   {
    "red": "ETH",
